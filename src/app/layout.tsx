@@ -1,0 +1,30 @@
+import type { Metadata } from "next";
+import type { ReactNode } from "react";
+import "./globals.css";
+import { CartProvider } from "@/context/CartContext";
+
+export const metadata: Metadata = {
+  title: "Shine & Polish Enterprises | Marble Polish at ₹50/Sq.Ft, Sofa & House Cleaning",
+  description:
+    "Shine & Polish Enterprises - Marble Polishing at ₹50/sq.ft, Sofa Cleaning & House Deep Cleaning. Call +91 636297057 or email shinepolishenterprises@gmail.com. 100% Mirror Finish Guarantee.",
+  keywords: [
+    "marble polish 50rs per square feet",
+    "marble polish rate 50rs",
+    "marble polish service",
+    "sofa cleaning service",
+    "house cleaning service",
+    "shine & polish enterprises",
+    "shinepolishenterprises@gmail.com",
+    "636297057",
+  ],
+};
+
+export default function RootLayout({ children }: { children: ReactNode }) {
+  return (
+    <html lang="en" className="scroll-smooth">
+      <body className="bg-slate-100 text-slate-900 antialiased font-sans selection:bg-emerald-200 selection:text-emerald-900">
+        <CartProvider>{children}</CartProvider>
+      </body>
+    </html>
+  );
+}
