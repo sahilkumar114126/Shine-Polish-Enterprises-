@@ -1,9 +1,9 @@
 "use client";
 
-import React, { useEffect, useState, use } from "react";
+import React, { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { useRouter } from "next/navigation";
+import { useRouter, useParams } from "next/navigation";
 import { useCart } from "@/context/CartContext";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -24,13 +24,10 @@ import {
   Check,
 } from "lucide-react";
 
-export default function ServiceDetailPage({
-  params,
-}: {
-  params: Promise<{ slug: string }>;
-}) {
+export default function ServiceDetailPage() {
   const router = useRouter();
-  const { slug } = use(params);
+  const params = useParams();
+  const slug = (params?.slug as string) || "marble-polishing-service";
   const { addItem } = useCart();
 
   const [service, setService] = useState<any>(null);

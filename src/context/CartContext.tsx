@@ -48,30 +48,31 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
   const [isCartOpen, setIsCartOpen] = useState(false);
   const [couponCode, setCouponCode] = useState("");
   const [discountPercent, setDiscountPercent] = useState(0);
-  const [hasHydrated, setHasHydrated] = useState(false);
 
-  // Hydrate from localStorage
+  // Hydrate from localStorage once on mount safely
   useEffect(() => {
     try {
-      const stored = localStorage.getItem(STORAGE_KEY);
+      const stored = window.localStorage.getItem(STORAGE_KEY);
       if (stored) {
-        setItems(JSON.parse(stored));
+        const parsed = JSON.parse(stored);
+        if (Array.isArray(parsed)) {
+          // eslint-disable-next-line react-hooks/set-state-in-effect
+          setItems(parsed);
+        }
       }
     } catch (e) {
       console.error("Could not load cart from localStorage", e);
     }
-    setHasHydrated(true);
   }, []);
 
   // Save to localStorage
   useEffect(() => {
-    if (!hasHydrated) return;
     try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(items));
+      window.localStorage.setItem(STORAGE_KEY, JSON.stringify(items));
     } catch (e) {
       console.error("Could not save cart to localStorage", e);
     }
-  }, [items, hasHydrated]);
+  }, [items]);
 
   const generateItemId = (
     serviceSlug: string,

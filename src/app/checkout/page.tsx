@@ -38,7 +38,11 @@ export default function CheckoutPage() {
   const [city, setCity] = useState("Bengaluru / Metro Area");
   const [postalCode, setPostalCode] = useState("560034");
   const [propertyType, setPropertyType] = useState("apartment");
-  const [serviceDate, setServiceDate] = useState("");
+  const [serviceDate, setServiceDate] = useState(() => {
+    const tomorrow = new Date();
+    tomorrow.setDate(tomorrow.getDate() + 1);
+    return tomorrow.toISOString().split("T")[0];
+  });
   const [timeSlot, setTimeSlot] = useState("09:00 AM - 01:00 PM (Morning Slot)");
   const [specialNotes, setSpecialNotes] = useState("");
   const [paymentMethod, setPaymentMethod] = useState("cod");
@@ -50,13 +54,6 @@ export default function CheckoutPage() {
 
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [errorMessage, setErrorMessage] = useState("");
-
-  // Default date to tomorrow
-  useEffect(() => {
-    const tomorrow = new Date();
-    tomorrow.setDate(tomorrow.getDate() + 1);
-    setServiceDate(tomorrow.toISOString().split("T")[0]);
-  }, []);
 
   const handleSubmitBooking = async (e: React.FormEvent) => {
     e.preventDefault();

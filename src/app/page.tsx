@@ -19,12 +19,16 @@ export const dynamic = "force-dynamic";
 
 export default async function HomePage() {
   // Ensure database is seeded with services and updated ₹50/sq.ft rates
-  await seedDatabase();
-
-  const allServices = await db
-    .select()
-    .from(services)
-    .orderBy(desc(services.isFeatured));
+  let allServices: any[] = [];
+  try {
+    await seedDatabase();
+    allServices = await db
+      .select()
+      .from(services)
+      .orderBy(desc(services.isFeatured));
+  } catch (err) {
+    console.error("Database query fallback in HomePage:", err);
+  }
 
   // FAQ list
   const faqs = [

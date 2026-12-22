@@ -1,7 +1,8 @@
 "use client";
 
-import React, { useEffect, useState, use } from "react";
+import React, { useEffect, useState } from "react";
 import Link from "next/link";
+import { useParams } from "next/navigation";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import {
@@ -18,12 +19,9 @@ import {
   ArrowRight,
 } from "lucide-react";
 
-export default function OrderConfirmationPage({
-  params,
-}: {
-  params: Promise<{ orderNumber: string }>;
-}) {
-  const { orderNumber } = use(params);
+export default function OrderConfirmationPage() {
+  const params = useParams();
+  const orderNumber = (params?.orderNumber as string) || "";
   const [orderData, setOrderData] = useState<any>(null);
   const [items, setItems] = useState<any[]>([]);
   const [loading, setLoading] = useState(true);
