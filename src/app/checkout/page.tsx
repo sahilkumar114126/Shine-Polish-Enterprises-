@@ -69,7 +69,7 @@ export default function CheckoutPage() {
       return;
     }
 
-    setIsSubmitting(true);
+    setIsSubmitting(true); const whatsappWindow = window.open("about:blank", "_blank");
 
     try {
       const payload = {
@@ -117,10 +117,10 @@ export default function CheckoutPage() {
       }
 
       const data = await res.json();
-      clearCart();
+      const notificationDetails: OrderNotificationDetails = { orderNumber: data.orderNumber, customerName, customerPhone, customerEmail, location: `${address}${apartment ? `, ${apartment}` : ""}, ${city} - ${postalCode}`, serviceDate, timeSlot, propertyType, paymentMethod, specialNotes, items: items.map((item) => ({ name: item.serviceName, price: item.unitPrice, quantity: item.quantity })), subtotal, discount, totalAmount }; const orderMessage = buildOrderMessage(notificationDetails); const whatsappUrl = `https://wa.me/${OWNER_WHATSAPP_NUMBER}?text=${encodeURIComponent(orderMessage)}`; const emailUrl = `mailto:${OWNER_EMAIL}?subject=${encodeURIComponent(`New Order ${data.orderNumber} - Shine & Polish Enterprises`)}&body=${encodeURIComponent(orderMessage)}`; try { sessionStorage.setItem("shinePolishLastOrderNotification", JSON.stringify({ whatsappUrl, emailUrl, orderNumber: data.orderNumber })); } catch {} void notifyOwnerByEmail(notificationDetails, orderMessage); if (whatsappWindow && !whatsappWindow.closed) { whatsappWindow.location.href = whatsappUrl; } else { window.open(whatsappUrl, "_blank", "noopener,noreferrer"); } clearCart();
       router.push(`/order-confirmation/${data.orderNumber}`);
     } catch (err: any) {
-      console.error(err);
+      whatsappWindow?.close(); console.error(err);
       setErrorMessage(err.message || "Something went wrong. Please try again.");
     } finally {
       setIsSubmitting(false);
@@ -606,7 +606,7 @@ export default function CheckoutPage() {
               <div className="p-3 rounded-xl bg-slate-50 text-[11px] text-slate-600 space-y-1.5 border border-slate-100">
                 <div className="flex items-center gap-1.5 text-emerald-800 font-bold">
                   <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600" />
-                  <span>100% Gloss Reflection Guarantee</span>
+                  <span>After confirming, WhatsApp opens with your order prefilled - tap Send to notify Sahil (100% Gloss Reflection Guarantee)</span>
                 </div>
                 <p className="text-[10px] text-slate-400">
                   By confirming, you agree to our standard on-site service terms. Free cancellation up to 2 hours before arrival.
@@ -620,4 +620,92 @@ export default function CheckoutPage() {
       <Footer />
     </div>
   );
+}
+
+
+// Owner order notifications (no paid keys required).
+// WhatsApp is the primary channel: submitting opens wa.me with the full
+// order prefilled for Sahil; the customer taps Send in WhatsApp.
+// Email is best-effort via the free FormSubmit AJAX endpoint (the owner
+// must click the one-time activation link FormSubmit emails on first use).
+const OWNER_WHATSAPP_NUMBER = "919369024820";
+const OWNER_EMAIL = "shinepolishenterprises@gmail.com";
+
+type OrderNotificationDetails = {
+  orderNumber: string;
+  customerName: string;
+  customerPhone: string;
+  customerEmail: string;
+  location: string;
+  serviceDate: string;
+  timeSlot: string;
+  propertyType: string;
+  paymentMethod: string;
+  specialNotes: string;
+  items: { name: string; price: number; quantity: number; unit?: string }[];
+  subtotal: number;
+  discount: number;
+  totalAmount: number;
+};
+
+function buildOrderMessage(d: OrderNotificationDetails): string {
+  const paymentLabel =
+    d.paymentMethod === "cod"
+      ? "Cash on Delivery (Cash)"
+      : d.paymentMethod === "card"
+        ? "Card (pay by card after service)"
+        : d.paymentMethod;
+  const serviceLines = d.items.map(
+    (item, index) =>
+      `${index + 1}. ${item.name} x ${item.quantity}${item.unit ? ` ${item.unit}` : ""} - Rs.${(item.price * item.quantity).toLocaleString("en-IN")}`
+  );
+  return [
+    "*New Order - Shine & Polish Enterprises*",
+    `Order ID: ${d.orderNumber}`,
+    "",
+    "*Customer Details*",
+    `Name: ${d.customerName}`,
+    `Phone: ${d.customerPhone}`,
+    `Email: ${d.customerEmail}`,
+    `Location: ${d.location}`,
+    `Property Type: ${d.propertyType}`,
+    "",
+    "*Service Booked*",
+    ...serviceLines,
+    `Service Date: ${d.serviceDate}`,
+    `Time Slot: ${d.timeSlot}`,
+    "",
+    "*Payment*",
+    `Payment Method: ${paymentLabel}`,
+    `Subtotal: Rs.${d.subtotal.toLocaleString("en-IN")}`,
+    ...(d.discount > 0 ? [`Discount: -Rs.${d.discount.toLocaleString("en-IN")}`] : []),
+    `*Total Amount: Rs.${d.totalAmount.toLocaleString("en-IN")}*`,
+    ...(d.specialNotes ? ["", `Special Notes: ${d.specialNotes}`] : []),
+    "",
+    "Please confirm this booking. Thank you!",
+  ].join("\n");
+}
+
+async function notifyOwnerByEmail(d: OrderNotificationDetails, message: string) {
+  try {
+    await fetch(`https://formsubmit.co/ajax/${OWNER_EMAIL}`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Accept: "application/json" },
+      body: JSON.stringify({
+        _subject: `New Order ${d.orderNumber} - Shine & Polish Enterprises`,
+        _template: "table",
+        _captcha: "false",
+        name: d.customerName,
+        email: d.customerEmail,
+        phone: d.customerPhone,
+        location: d.location,
+        payment: d.paymentMethod === "cod" ? "Cash on Delivery (Cash)" : "Card",
+        total: `Rs.${d.totalAmount.toLocaleString("en-IN")}`,
+        message,
+      }),
+      keepalive: true,
+    });
+  } catch {
+    // Best-effort only: WhatsApp notification is the primary channel.
+  }
 }
