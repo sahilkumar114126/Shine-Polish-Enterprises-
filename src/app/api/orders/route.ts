@@ -26,7 +26,7 @@ export async function POST(request: NextRequest) {
       totalAmount,
     } = body;
 
-    if (!customerName || !customerEmail || !customerPhone || !address || !city || !serviceDate || !timeSlot) {
+    if (!customerName || !customerPhone || !address || !city || !serviceDate || !timeSlot) {
       return NextResponse.json(
         { error: "Please fill in all required customer and location fields." },
         { status: 400 }
