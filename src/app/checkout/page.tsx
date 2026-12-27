@@ -64,7 +64,7 @@ export default function CheckoutPage() {
       return;
     }
 
-    if (!customerName || !customerEmail || !customerPhone || !address || !serviceDate) {
+    if (!customerName || !customerPhone || !address || !serviceDate) {
       setErrorMessage("Please complete all required fields marked with *.");
       return;
     }
@@ -236,14 +236,14 @@ export default function CheckoutPage() {
 
                 <div>
                   <label className="text-xs font-bold text-slate-700 block mb-1">
-                    Email Address (for Invoice &amp; Receipt) *
+                    Email Address (Optional)
                   </label>
                   <div className="relative">
                     <Mail className="w-4 h-4 absolute left-3.5 top-3 text-slate-400" />
                     <input
                       type="email"
-                      required
-                      placeholder="e.g. david@example.com"
+                    
+                      placeholder="Optional - leave blank if you prefer WhatsApp updates"
                       value={customerEmail}
                       onChange={(e) => setCustomerEmail(e.target.value)}
                       className="w-full pl-10 pr-3.5 py-2.5 text-xs font-medium rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-hidden focus:border-emerald-600"
@@ -666,7 +666,7 @@ function buildOrderMessage(d: OrderNotificationDetails): string {
     "*Customer Details*",
     `Name: ${d.customerName}`,
     `Phone: ${d.customerPhone}`,
-    `Email: ${d.customerEmail}`,
+    `Email: ${d.customerEmail || "Not provided"}`,
     `Location: ${d.location}`,
     `Property Type: ${d.propertyType}`,
     "",
@@ -696,7 +696,7 @@ async function notifyOwnerByEmail(d: OrderNotificationDetails, message: string) 
         _template: "table",
         _captcha: "false",
         name: d.customerName,
-        email: d.customerEmail,
+        email: d.customerEmail || OWNER_EMAIL,
         phone: d.customerPhone,
         location: d.location,
         payment: d.paymentMethod === "cod" ? "Cash on Delivery (Cash)" : "Card",
