@@ -103,7 +103,7 @@ export default function RealWorkGallery() {
           <div className="flex flex-wrap items-center justify-center gap-2 pt-2">
             {[
               { id: "all", label: "All On-Site Photos" },
-              { id: "marble", label: "Marble Polish (₹50/sq.ft)" },
+              { id: "marble", label: "Marble Polish (₹60/sq.ft)" },
               { id: "sofa", label: "Sofa Foam Spa" },
               { id: "house", label: "House Deep Cleaning" },
             ].map((tab) => (

@@ -13,7 +13,7 @@ export default function Footer() {
               <Award className="w-6 h-6" />
             </div>
             <div>
-              <h4 className="text-white font-bold text-sm">₹50 / Sq. Ft Flat Rate</h4>
+              <h4 className="text-white font-bold text-sm">₹60 / Sq. Ft Flat Rate</h4>
               <p className="text-xs text-slate-400 mt-1">
                 Honest, transparent pricing for Italian &amp; natural marble diamond crystallization.
               </p>
@@ -74,7 +74,7 @@ export default function Footer() {
               </div>
             </div>
             <p className="text-xs text-slate-400 leading-relaxed max-w-sm">
-              Shine &amp; Polish Enterprises is your premier destination for high-gloss Italian marble restoration at ₹50/sq.ft, rotary upholstery sofa deep foam cleaning, and complete home deep cleaning. Real on-site craftsmanship, industrial-grade equipment, and uncompromised results.
+              Shine &amp; Polish Enterprises is your premier destination for high-gloss Italian marble restoration at ₹60/sq.ft, rotary upholstery sofa deep foam cleaning, and complete home deep cleaning. Real on-site craftsmanship, industrial-grade equipment, and uncompromised results.
             </p>
 
             {/* Social & Verification Badges */}
@@ -113,7 +113,7 @@ export default function Footer() {
                   href="/services/marble-polishing-service"
                   className="hover:text-emerald-400 transition"
                 >
-                  Marble Polish (₹50 / sq. ft)
+                  Marble Polish (₹60 / sq. ft)
                 </Link>
               </li>
               <li>
@@ -174,7 +174,7 @@ export default function Footer() {
               </li>
               <li>
                 <Link href="/#quote" className="hover:text-emerald-400 transition">
-                  ₹50 / Sq.Ft Calculator
+                  ₹60 / Sq.Ft Calculator
                 </Link>
               </li>
               <li>
@@ -213,8 +213,8 @@ export default function Footer() {
                 <Phone className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
                 <div>
                   <span className="block text-white font-medium">Direct Phone / WhatsApp:</span>
-                  <a href="tel:+91636297057" className="hover:text-emerald-300 font-bold text-white">
-                    +91 636297057
+                  <a href="tel:+916362970578" className="hover:text-emerald-300 font-bold text-white">
+                    +91 6362970578 / +91 9369024820
                   </a>
                 </div>
               </li>

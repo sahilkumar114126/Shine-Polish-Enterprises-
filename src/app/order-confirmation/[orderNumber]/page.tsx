@@ -120,11 +120,11 @@ export default function OrderConfirmationPage() {
             </button>
 
             <a
-              href="tel:+91636297057"
+              href="tel:+916362970578"
               className="px-4 py-2 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-semibold text-xs flex items-center gap-1.5 shadow-sm transition"
             >
               <Phone className="w-3.5 h-3.5" />
-              <span>Call Dispatch: +91 636297057</span>
+              <span>Call Dispatch: +91 6362970578 / +91 9369024820</span>
             </a>
           </div>
         </div>

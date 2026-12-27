@@ -4,9 +4,9 @@ import "./globals.css";
 import { CartProvider } from "@/context/CartContext";
 
 export const metadata: Metadata = {
-  title: "Shine & Polish Enterprises | Marble Polish at ₹50/Sq.Ft, Sofa & House Cleaning",
+  title: "Shine & Polish Enterprises | Marble Polish at ₹60/Sq.Ft, Sofa & House Cleaning",
   description:
-    "Shine & Polish Enterprises - Marble Polishing at ₹50/sq.ft, Sofa Cleaning & House Deep Cleaning. Call +91 636297057 or email shinepolishenterprises@gmail.com. 100% Mirror Finish Guarantee.",
+    "Shine & Polish Enterprises - Marble Polishing at ₹60/sq.ft, Sofa Cleaning & House Deep Cleaning. Call +91 6362970578 / +91 9369024820 or email shinepolishenterprises@gmail.com. 100% Mirror Finish Guarantee.",
   keywords: [
     "marble polish 50rs per square feet",
     "marble polish rate 50rs",
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     "house cleaning service",
     "shine & polish enterprises",
     "shinepolishenterprises@gmail.com",
-    "636297057",
+    "6362970578",
   ],
 };
 

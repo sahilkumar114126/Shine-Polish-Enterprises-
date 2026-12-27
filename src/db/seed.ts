@@ -10,12 +10,12 @@ export async function seedDatabase() {
       .where(eq(services.slug, "marble-polishing-service"))
       .limit(1);
 
-    // If marble polishing is already seeded with the ₹50/sq.ft rate, don't reseed
-    if (existingMarble.length > 0 && existingMarble[0].basePrice === 50) {
+    // If marble polishing is already seeded with the ₹60/sq.ft rate, don't reseed
+    if (existingMarble.length > 0 && existingMarble[0].basePrice === 60) {
       return;
     }
 
-    console.log("Seeding Shine & Polish Enterprises database with ₹50/sq.ft rates...");
+    console.log("Seeding Shine & Polish Enterprises database with ₹60/sq.ft rates...");
 
     // Delete existing services and reviews to apply updated rates cleanly
     await db.delete(services);
@@ -26,15 +26,15 @@ export async function seedDatabase() {
       .values([
         {
           slug: "marble-polishing-service",
-          name: "Italian & Natural Marble Diamond Polishing Service (₹50 / Sq. Ft)",
+          name: "Italian & Natural Marble Diamond Polishing Service (₹60 / Sq. Ft)",
           category: "marble-polishing",
           shortDescription:
-            "Restores dull, scratched, and etched marble to a breathtaking wet-look mirror reflection with 7-stage Italian diamond abrasive pads, crystallization & nano-sealant at just ₹50 per square feet.",
+            "Restores dull, scratched, and etched marble to a breathtaking wet-look mirror reflection with 7-stage Italian diamond abrasive pads, crystallization & nano-sealant at just ₹60 per square feet.",
           fullDescription:
-            "At Shine & Polish Enterprises, we specialize in high-end Italian, Makrana, Statuario, Katni, Botticino, and composite marble restoration. Our master technicians use heavy-duty industrial single-disc rotary machines with 7-stage diamond abrasive pads (ranging from 100 to 3000 grit) to eliminate lippage, surface scratches, and acid etches. We then infuse genuine Italian Klindex fluorosilicate crystallization compounds that chemically bond with the calcium in your stone, producing a brilliant, glass-like liquid mirror shine that repels oil, water, and acidic stains. All work is executed with zero-dust slurry extraction at our transparent flat rate of ₹50 per square feet.",
-          basePrice: 50,
+            "At Shine & Polish Enterprises, we specialize in high-end Italian, Makrana, Statuario, Katni, Botticino, and composite marble restoration. Our master technicians use heavy-duty industrial single-disc rotary machines with 7-stage diamond abrasive pads (ranging from 100 to 3000 grit) to eliminate lippage, surface scratches, and acid etches. We then infuse genuine Italian Klindex fluorosilicate crystallization compounds that chemically bond with the calcium in your stone, producing a brilliant, glass-like liquid mirror shine that repels oil, water, and acidic stains. All work is executed with zero-dust slurry extraction at our transparent flat rate of ₹60 per square feet.",
+          basePrice: 60,
           discountedPrice: 65,
-          pricingUnit: "₹50 / sq. ft (50 Rs per square feet)",
+          pricingUnit: "₹60 / sq. ft (60 Rs per square feet)",
           durationEstimate: "4 - 6 Hours",
           rating: "4.98",
           reviewCount: 184,
@@ -45,7 +45,7 @@ export async function seedDatabase() {
             "/images/marble-crystallization.jpg",
           ],
           features: [
-            "Flat Transparent Rate: ₹50 Per Square Feet (No Hidden Charges)",
+            "Flat Transparent Rate: ₹60 Per Square Feet (No Hidden Charges)",
             "7-Stage Diamond Grinding (Removes Etches & Deep Scratches)",
             "Genuine Italian Crystallization Powder for Glass Mirror Shine",
             "Hydrophobic Nano-Sealer (Guards Against Wine, Tea, Oil & Acid Stains)",
@@ -58,7 +58,7 @@ export async function seedDatabase() {
               step: 1,
               title: "On-Site Area Measurement & Gloss Audit",
               description:
-                "We calculate exact floor square footage at ₹50/sq.ft and inspect the stone type, testing initial gloss levels.",
+                "We calculate exact floor square footage at ₹60/sq.ft and inspect the stone type, testing initial gloss levels.",
             },
             {
               step: 2,
@@ -88,16 +88,16 @@ export async function seedDatabase() {
           options: [
             {
               id: "area_size",
-              name: "Floor Area Coverage (at ₹50 / Sq. Ft)",
+              name: "Floor Area Coverage (at ₹60 / Sq. Ft)",
               type: "select",
               choices: [
-                { label: "400 sq. ft (₹20,000 @ ₹50/sq.ft)", priceDelta: 19950, isDefault: true },
-                { label: "200 sq. ft (₹10,000 @ ₹50/sq.ft)", priceDelta: 9950 },
-                { label: "600 sq. ft (₹30,000 @ ₹50/sq.ft)", priceDelta: 29950 },
-                { label: "800 sq. ft (₹40,000 @ ₹50/sq.ft)", priceDelta: 39950 },
-                { label: "1,200 sq. ft (₹60,000 @ ₹50/sq.ft)", priceDelta: 59950 },
-                { label: "2,000 sq. ft (₹1,00,000 @ ₹50/sq.ft)", priceDelta: 99950 },
-                { label: "Per Sq. Ft Rate Booking (₹50 / sq. ft)", priceDelta: 0 },
+                { label: "400 sq. ft (₹20,000 @ ₹60/sq.ft)", priceDelta: 19950, isDefault: true },
+                { label: "200 sq. ft (₹10,000 @ ₹60/sq.ft)", priceDelta: 9950 },
+                { label: "600 sq. ft (₹30,000 @ ₹60/sq.ft)", priceDelta: 29950 },
+                { label: "800 sq. ft (₹40,000 @ ₹60/sq.ft)", priceDelta: 39950 },
+                { label: "1,200 sq. ft (₹60,000 @ ₹60/sq.ft)", priceDelta: 59950 },
+                { label: "2,000 sq. ft (₹1,00,000 @ ₹60/sq.ft)", priceDelta: 99950 },
+                { label: "Per Sq. Ft Rate Booking (₹60 / sq. ft)", priceDelta: 0 },
               ],
             },
             {
@@ -128,7 +128,7 @@ export async function seedDatabase() {
             "Thermal Fiber Buffing Discs",
           ],
           isFeatured: true,
-          badge: "₹50 Per Sq. Ft • 100% Mirror Reflection",
+          badge: "₹60 Per Sq. Ft • 100% Mirror Reflection",
         },
         {
           slug: "sofa-cleaning-service",
@@ -493,7 +493,7 @@ export async function seedDatabase() {
           ],
           features: [
             "Complete 3-4 BHK Deep House Cleaning (Kitchen + Bathrooms + Balcony)",
-            "Living & Dining Hall Marble Floor Crystallization & Polish (Up to 500 sq.ft @ ₹50/sq.ft value)",
+            "Living & Dining Hall Marble Floor Crystallization & Polish (Up to 500 sq.ft @ ₹60/sq.ft value)",
             "5-Seater Sofa & 4 Cushions Shampoo & Deep Extraction Clean",
             "Dedicated 4-Specialist Team with Master Lead Technician",
             "Free Inspection & 100% Satisfaction or Free Re-Clean Guarantee",
@@ -554,9 +554,9 @@ export async function seedDatabase() {
         customerName: "Ramesh Sharma",
         customerCity: "HSR Layout",
         rating: 5,
-        title: "Incredible mirror finish at exact ₹50/sq.ft!",
+        title: "Incredible mirror finish at exact ₹60/sq.ft!",
         comment:
-          "Our 10-year-old Italian Botticino marble had turned hazy and scratched. Shine & Polish Enterprises quoted ₹50 per square feet and delivered stunning glass-like reflections. The whole hall now mirrors the balcony lighting like liquid glass! Clean, zero dust, and very polite team.",
+          "Our 10-year-old Italian Botticino marble had turned hazy and scratched. Shine & Polish Enterprises quoted ₹60 per square feet and delivered stunning glass-like reflections. The whole hall now mirrors the balcony lighting like liquid glass! Clean, zero dust, and very polite team.",
         verifiedPurchase: true,
       },
       {
@@ -596,12 +596,12 @@ export async function seedDatabase() {
         rating: 5,
         title: "Best investment for our new home move-in",
         comment:
-          "Booked the Supreme Combo right before moving in. In one day they polished our 800 sq.ft marble hall at ₹50/sq.ft, deep-cleaned the entire house, and shampooed our sectional. Tremendous work ethic. Highly recommended!",
+          "Booked the Supreme Combo right before moving in. In one day they polished our 800 sq.ft marble hall at ₹60/sq.ft, deep-cleaned the entire house, and shampooed our sectional. Tremendous work ethic. Highly recommended!",
         verifiedPurchase: true,
       },
     ]);
 
-    console.log("Database seeded successfully with", seededServices.length, "services with updated ₹50/sq.ft rates!");
+    console.log("Database seeded successfully with", seededServices.length, "services with updated ₹60/sq.ft rates!");
   } catch (error) {
     console.error("Error seeding database:", error);
   }

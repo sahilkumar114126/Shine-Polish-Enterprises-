@@ -17,9 +17,9 @@ export default function InstantQuoteSection() {
   const calculateEstimate = () => {
     let base = 0;
     if (serviceType === "marble") {
-      // Direct ₹50 per square feet calculation
+      // Direct ₹60 per square feet calculation
       const sqft = Math.max(50, Number(customSqFt) || 400);
-      base = sqft * 50;
+      base = sqft * 60;
       if (finishOption === "satin") base += Math.round(sqft * 5);
       if (finishOption === "antique") base += Math.round(sqft * 10);
     } else if (serviceType === "sofa") {
@@ -54,7 +54,7 @@ export default function InstantQuoteSection() {
           name,
           phone,
           serviceInterest: `${serviceType.toUpperCase()} - ${
-            serviceType === "marble" ? `${customSqFt} sq.ft @ ₹50/sq.ft` : sizeOption
+            serviceType === "marble" ? `${customSqFt} sq.ft @ ₹60/sq.ft` : sizeOption
           } (${finishOption})`,
           estimatedArea: serviceType === "marble" ? `${customSqFt} sq.ft` : sizeOption,
           message: `Estimated Quote shown: ₹${estimatedPrice.toLocaleString("en-IN")}. Customer requested direct callback from Shine & Polish Enterprises.`,
@@ -76,13 +76,13 @@ export default function InstantQuoteSection() {
           <div className="lg:col-span-5 space-y-5">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold uppercase tracking-wider">
               <Calculator className="w-3.5 h-3.5" />
-              Transparent ₹50 / Sq. Ft Rate
+              Transparent ₹60 / Sq. Ft Rate
             </div>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight">
               Instant Marble Polish &amp; Cleaning Cost Calculator
             </h2>
             <p className="text-sm text-slate-600 leading-relaxed">
-              No guesswork or inflated quotes. For marble polishing, we charge a crystal-clear rate of <strong className="text-emerald-700 font-extrabold">₹50 per square feet</strong>. Enter your square footage below for an exact estimate.
+              No guesswork or inflated quotes. For marble polishing, we charge a crystal-clear rate of <strong className="text-emerald-700 font-extrabold">₹60 per square feet</strong>. Enter your square footage below for an exact estimate.
             </p>
 
             <div className="space-y-3 pt-2">
@@ -91,7 +91,7 @@ export default function InstantQuoteSection() {
                   <CheckCircle2 className="w-4 h-4" />
                 </div>
                 <div className="text-xs text-slate-700">
-                  <strong className="text-slate-900">Guaranteed Flat Rate:</strong> ₹50 / sq. ft with 7-stage Italian diamond honing, crystallization &amp; nano-seal included.
+                  <strong className="text-slate-900">Guaranteed Flat Rate:</strong> ₹60 / sq. ft with 7-stage Italian diamond honing, crystallization &amp; nano-seal included.
                 </div>
               </div>
 
@@ -116,11 +116,11 @@ export default function InstantQuoteSection() {
 
             <div className="pt-4 flex flex-wrap items-center gap-4 text-xs font-semibold text-slate-700">
               <a
-                href="tel:+91636297057"
+                href="tel:+916362970578"
                 className="flex items-center gap-2 text-emerald-800 hover:text-emerald-900 font-extrabold"
               >
                 <Phone className="w-4 h-4 text-emerald-600" />
-                <span>Call Directly: +91 636297057</span>
+                <span>Call Directly: +91 6362970578 / +91 9369024820</span>
               </a>
               <div className="flex items-center gap-2 text-emerald-700">
                 <ShieldCheck className="w-4 h-4" />
@@ -143,7 +143,7 @@ export default function InstantQuoteSection() {
                 </label>
                 <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
                   {[
-                    { id: "marble", label: "Marble Polish (₹50/sq.ft)" },
+                    { id: "marble", label: "Marble Polish (₹60/sq.ft)" },
                     { id: "sofa", label: "Sofa Cleaning" },
                     { id: "house", label: "House Deep Clean" },
                     { id: "combo", label: "Supreme Combo" },
@@ -169,10 +169,10 @@ export default function InstantQuoteSection() {
                 <div>
                   <div className="flex items-center justify-between mb-2">
                     <label className="text-xs font-bold text-slate-700">
-                      2. Floor Area (Rate: ₹50 per square feet)
+                      2. Floor Area (Rate: ₹60 per square feet)
                     </label>
                     <span className="text-xs font-extrabold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded">
-                      {customSqFt} sq. ft = ₹{(customSqFt * 50).toLocaleString("en-IN")}
+                      {customSqFt} sq. ft = ₹{(customSqFt * 60).toLocaleString("en-IN")}
                     </span>
                   </div>
 
@@ -301,7 +301,7 @@ export default function InstantQuoteSection() {
                       ₹{estimatedPrice.toLocaleString("en-IN")}
                     </span>
                     <span className="text-xs text-slate-400">
-                      {serviceType === "marble" ? `(@ ₹50 / sq. ft)` : "(All materials & tax included)"}
+                      {serviceType === "marble" ? `(@ ₹60 / sq. ft)` : "(All materials & tax included)"}
                     </span>
                   </div>
                 </div>

@@ -30,7 +30,7 @@ export default function Navbar() {
           <div className="flex flex-wrap items-center justify-center sm:justify-start gap-3 text-center sm:text-left">
             <span className="flex items-center gap-1 text-emerald-400 font-extrabold bg-emerald-950/80 px-2 py-0.5 rounded border border-emerald-800">
               <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400" />
-              Marble Polish Rate: ₹50 / Sq. Ft
+              Marble Polish Rate: ₹60 / Sq. Ft
             </span>
 
             <a
@@ -71,11 +71,11 @@ export default function Navbar() {
 
             {/* Direct Phone Call */}
             <a
-              href="tel:+91636297057"
+              href="tel:+916362970578"
               className="flex items-center gap-1.5 text-amber-400 hover:text-amber-300 font-extrabold bg-slate-800 px-2.5 py-1 rounded-md border border-slate-700 transition"
             >
               <Phone className="w-3.5 h-3.5" />
-              <span>+91 636297057</span>
+              <span>+91 6362970578 / +91 9369024820</span>
             </a>
           </div>
         </div>
@@ -111,7 +111,7 @@ export default function Navbar() {
             className="px-3.5 py-2 rounded-lg hover:text-emerald-700 hover:bg-emerald-50 flex items-center gap-1.5 transition"
           >
             <Layers className="w-4 h-4 text-emerald-600" />
-            Marble Polish (₹50/sq.ft)
+            Marble Polish (₹60/sq.ft)
           </Link>
           <Link
             href="/services/sofa-cleaning-service"
@@ -137,7 +137,7 @@ export default function Navbar() {
             href="/#quote"
             className="px-3.5 py-2 rounded-lg hover:text-emerald-700 hover:bg-emerald-50 transition"
           >
-            ₹50 Calculator
+            ₹60 Calculator
           </Link>
         </nav>
 
@@ -145,7 +145,7 @@ export default function Navbar() {
         <div className="flex items-center gap-3">
           {/* WhatsApp / Call quick link */}
           <a
-            href="https://wa.me/91636297057?text=Hi%20Shine%20%26%20Polish%20Enterprises%2C%20I%20want%20to%20inquire%20about%20Marble%20Polishing%20%28%E2%82%B950%2Fsq.ft%29%20%2F%20Cleaning%20Services."
+            href="https://wa.me/916362970578?text=Hi%20Shine%20%26%20Polish%20Enterprises%2C%20I%20want%20to%20inquire%20about%20Marble%20Polishing%20%28%E2%82%B950%2Fsq.ft%29%20%2F%20Cleaning%20Services."
             target="_blank"
             rel="noopener noreferrer"
             className="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-emerald-50 text-emerald-800 border border-emerald-200 hover:bg-emerald-100 text-xs font-bold transition"
@@ -193,7 +193,7 @@ export default function Navbar() {
           {/* Quick Rate Banner */}
           <div className="p-2.5 rounded-lg bg-emerald-50 border border-emerald-200 text-xs text-emerald-900 font-bold flex items-center justify-between">
             <span>Marble Polishing Rate:</span>
-            <span className="text-emerald-700 font-extrabold">₹50 / sq. ft</span>
+            <span className="text-emerald-700 font-extrabold">₹60 / sq. ft</span>
           </div>
 
           <Link
@@ -209,7 +209,7 @@ export default function Navbar() {
             className="flex items-center gap-2 px-3 py-2 rounded-lg hover:bg-slate-100 text-slate-800"
           >
             <Layers className="w-4 h-4 text-emerald-600" />
-            Marble Diamond Polishing (₹50/sq.ft)
+            Marble Diamond Polishing (₹60/sq.ft)
           </Link>
           <Link
             href="/services/sofa-cleaning-service"
@@ -239,17 +239,17 @@ export default function Navbar() {
             onClick={() => setMobileMenuOpen(false)}
             className="block px-3 py-2 rounded-lg hover:bg-slate-100 text-slate-800"
           >
-            Instant ₹50 Estimate Calculator
+            Instant ₹60 Estimate Calculator
           </Link>
 
           {/* Social Links on Mobile */}
           <div className="pt-2 border-t border-slate-100 flex flex-col gap-2 text-xs">
             <a
-              href="tel:+91636297057"
+              href="tel:+916362970578"
               className="flex items-center gap-2 px-3 py-2 rounded-lg bg-slate-900 text-white font-bold"
             >
               <Phone className="w-4 h-4 text-emerald-400" />
-              <span>Call +91 636297057</span>
+              <span>Call +91 6362970578 / +91 9369024820</span>
             </a>
             <a
               href="mailto:shinepolishenterprises@gmail.com"

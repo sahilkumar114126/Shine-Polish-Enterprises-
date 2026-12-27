@@ -25,20 +25,20 @@ export default function HeroSection() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           {/* Left Text & CTA */}
           <div className="lg:col-span-7 space-y-6 text-center lg:text-left">
-            {/* Top Badge: Highlight Marble Polishing ₹50 per square feet */}
+            {/* Top Badge: Highlight Marble Polishing ₹60 per square feet */}
             <div className="inline-flex flex-wrap items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-950/90 border border-emerald-800 text-emerald-400 text-xs font-bold uppercase tracking-wider shadow-sm">
               <Sparkles className="w-3.5 h-3.5 text-emerald-400 animate-spin" />
-              <span>Special Rate: Marble Polishing at ₹50 / Sq. Ft</span>
+              <span>Special Rate: Marble Polishing at ₹60 / Sq. Ft</span>
             </div>
 
             {/* Main Heading */}
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black text-white tracking-tight leading-[1.1]">
-              Mirror-Shine Marble at ₹50/Sq.Ft, Pristine Sofas &amp; Spotless Homes
+              Mirror-Shine Marble at ₹60/Sq.Ft, Pristine Sofas &amp; Spotless Homes
             </h1>
 
             {/* Subtext */}
             <p className="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto lg:mx-0 leading-relaxed font-normal">
-              Specialist diamond-grit marble restoration at <strong className="text-emerald-400 font-extrabold">₹50 per square feet</strong>, rotary upholstery foam extraction, and complete residential deep cleaning. Real on-site craftsmanship with a <strong className="text-white font-semibold">100% mirror reflection guarantee</strong>.
+              Specialist diamond-grit marble restoration at <strong className="text-emerald-400 font-extrabold">₹60 per square feet</strong>, rotary upholstery foam extraction, and complete residential deep cleaning. Real on-site craftsmanship with a <strong className="text-white font-semibold">100% mirror reflection guarantee</strong>.
             </p>
 
             {/* Fast Value Bullets */}
@@ -46,7 +46,7 @@ export default function HeroSection() {
               <div className="flex items-center gap-2 p-2.5 rounded-xl bg-slate-800/60 border border-slate-700/60">
                 <Layers className="w-4 h-4 text-emerald-400 shrink-0" />
                 <span className="text-xs font-semibold text-slate-200">
-                  ₹50 / Sq.Ft Marble Polish
+                  ₹60 / Sq.Ft Marble Polish
                 </span>
               </div>
               <div className="flex items-center gap-2 p-2.5 rounded-xl bg-slate-800/60 border border-slate-700/60">
@@ -74,15 +74,15 @@ export default function HeroSection() {
               </Link>
 
               <a
-                href="tel:+91636297057"
+                href="tel:+916362970578"
                 className="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-emerald-400 font-extrabold text-sm border border-slate-700 flex items-center justify-center gap-2 transition"
               >
                 <Phone className="w-4 h-4" />
-                <span>Call +91 636297057</span>
+                <span>Call +91 6362970578 / +91 9369024820</span>
               </a>
 
               <a
-                href="https://wa.me/91636297057?text=Hi%20Shine%20%26%20Polish%20Enterprises%2C%20I%20want%20to%20know%20more%20about%20your%20Marble%20Polish%20service%20at%20%E2%82%B950%2Fsq.ft."
+                href="https://wa.me/916362970578?text=Hi%20Shine%20%26%20Polish%20Enterprises%2C%20I%20want%20to%20know%20more%20about%20your%20Marble%20Polish%20service%20at%20%E2%82%B950%2Fsq.ft."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full sm:w-auto px-5 py-3.5 rounded-xl bg-emerald-950/80 hover:bg-emerald-900 text-emerald-300 font-bold text-xs border border-emerald-700 flex items-center justify-center gap-1.5 transition"
@@ -137,7 +137,7 @@ export default function HeroSection() {
                 <div className="absolute top-4 left-4 right-4 flex items-center justify-between">
                   <div className="px-3 py-1.5 rounded-full bg-slate-900/90 backdrop-blur-md text-emerald-400 font-bold text-xs border border-emerald-800/80 flex items-center gap-1.5 shadow-md">
                     <Sparkles className="w-3.5 h-3.5" />
-                    <span>Rate: ₹50 / Sq. Ft</span>
+                    <span>Rate: ₹60 / Sq. Ft</span>
                   </div>
                   <div className="px-3 py-1 rounded-full bg-black/60 backdrop-blur-md text-white text-xs font-semibold">
                     100% Satisfaction
@@ -156,7 +156,7 @@ export default function HeroSection() {
                       </h3>
                     </div>
                     <div className="text-right">
-                      <span className="text-emerald-400 font-black text-lg">₹50</span>
+                      <span className="text-emerald-400 font-black text-lg">₹60</span>
                       <span className="text-[10px] text-slate-400 block">per sq. ft</span>
                     </div>
                   </div>
@@ -180,7 +180,7 @@ export default function HeroSection() {
             {/* Decorative background badge */}
             <div className="hidden sm:flex absolute -bottom-6 -left-6 bg-slate-900 border border-slate-700 p-3.5 rounded-2xl shadow-xl items-center gap-3">
               <div className="w-12 h-12 rounded-xl bg-emerald-600 text-white flex items-center justify-center font-black text-xs text-center leading-tight">
-                ₹50<br/>sq.ft
+                ₹60<br/>sq.ft
               </div>
               <div>
                 <span className="text-xs font-bold text-white block">Special Rate Guaranteed</span>

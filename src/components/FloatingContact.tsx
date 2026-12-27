@@ -23,12 +23,12 @@ export default function FloatingContact() {
 
           {/* Rate highlight */}
           <div className="p-2 rounded-lg bg-emerald-50 text-emerald-900 font-bold text-[11px] border border-emerald-200">
-            Marble Polish: ₹50 / Sq. Ft Flat Rate
+            Marble Polish: ₹60 / Sq. Ft Flat Rate
           </div>
 
           {/* WhatsApp Direct */}
           <a
-            href="https://wa.me/91636297057?text=Hi%20Shine%20%26%20Polish%20Enterprises%2C%20I%20want%20to%20inquire%20about%20Marble%20Polishing%20at%20%E2%82%B950%2Fsq.ft%20or%20Cleaning%20Services."
+            href="https://wa.me/916362970578?text=Hi%20Shine%20%26%20Polish%20Enterprises%2C%20I%20want%20to%20inquire%20about%20Marble%20Polishing%20at%20%E2%82%B950%2Fsq.ft%20or%20Cleaning%20Services."
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-2 p-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold transition shadow-xs"
@@ -39,11 +39,11 @@ export default function FloatingContact() {
 
           {/* Call Directly */}
           <a
-            href="tel:+91636297057"
+            href="tel:+916362970578"
             className="flex items-center gap-2 p-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold transition"
           >
             <Phone className="w-4 h-4 text-emerald-400" />
-            <span>Call +91 636297057</span>
+            <span>Call +91 6362970578 / +91 9369024820</span>
           </a>
 
           {/* Google Business Page */}
@@ -83,7 +83,7 @@ export default function FloatingContact() {
           <span className="relative inline-flex rounded-full h-3 w-3 bg-white" />
         </span>
         <Phone className="w-4 h-4" />
-        <span>+91 636297057 / WhatsApp</span>
+        <span>+91 6362970578 / +91 9369024820 / WhatsApp</span>
       </button>
     </div>
   );

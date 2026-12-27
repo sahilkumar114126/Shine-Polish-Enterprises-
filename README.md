@@ -1,7 +1,7 @@
 # Shine & Polish Enterprises 🪞✨
 
 A modern, high-conversion e-commerce and online service booking platform for **Shine & Polish Enterprises**, specializing in:
-- **Italian & Natural Marble Diamond Polishing** at **₹50 / Sq. Ft** (Flat transparent rate with 100% Mirror Finish Guarantee)
+- **Italian & Natural Marble Diamond Polishing** at **₹60 / Sq. Ft** (Flat transparent rate with 100% Mirror Finish Guarantee)
 - **Sofa & Upholstery Deep Extraction Foam Spa Cleaning**
 - **Complete Residential & Commercial Deep House Cleaning**
 
@@ -9,7 +9,7 @@ A modern, high-conversion e-commerce and online service booking platform for **S
 
 ## 📞 Direct Contact & Verified Links
 
-- **Phone & WhatsApp**: `+91 636297057`
+- **Phone & WhatsApp**: `+91 6362970578 / +91 9369024820`
 - **Email**: `shinepolishenterprises@gmail.com`
 - **Instagram**: [https://www.instagram.com/shinepolishenterprises](https://www.instagram.com/shinepolishenterprises?gwpx=MzN1ZWt2dm1qbGU0)
 - **Google Business Profile**: [Shine & polish Enterprises on Google (4.9 ★)](https://share.google/JsvAflZCEwBoBI2r0)
@@ -19,14 +19,14 @@ A modern, high-conversion e-commerce and online service booking platform for **S
 ## 🚀 Key Features
 
 1. **Service Catalog & Product Grid**:
-   - Italian & Natural Marble Diamond Crystallization Polish (₹50 / sq. ft)
+   - Italian & Natural Marble Diamond Crystallization Polish (₹60 / sq. ft)
    - Sofa Deep Foam Extraction Cleaning
    - Complete House Deep Cleaning (3-Person Uniformed Crew)
    - Granite & Terrazzo Crystallization Polish
    - Marble Countertop & Vanity Restoration
    - Supreme All-In-One Residence Revitalization Package
 2. **Interactive Rate & Quote Calculator**:
-   - Dynamic square footage slider calculating exact costs at ₹50/sq.ft in Indian Rupees (₹).
+   - Dynamic square footage slider calculating exact costs at ₹60/sq.ft in Indian Rupees (₹).
    - Instant callback request form.
 3. **Interactive Before & After Transformation Slider**:
    - Visual comparison showing dull stone vs. 100% liquid mirror reflection.

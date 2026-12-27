@@ -18,7 +18,7 @@ import { Star, HelpCircle, ArrowRight } from "lucide-react";
 export const dynamic = "force-dynamic";
 
 export default async function HomePage() {
-  // Ensure database is seeded with services and updated ₹50/sq.ft rates
+  // Ensure database is seeded with services and updated ₹60/sq.ft rates
   let allServices: any[] = [];
   try {
     await seedDatabase();
@@ -34,7 +34,7 @@ export default async function HomePage() {
   const faqs = [
     {
       q: "What is your Marble Polishing rate?",
-      a: "Our flat transparent rate is ₹50 per square feet (50 Rs / sq. ft). This comprehensive rate includes all 7-stage Italian diamond grinding, lippage leveling, authentic Klindex crystallization chemical bonding, and hydrophobic nano-seal coating with zero hidden material charges.",
+      a: "Our flat transparent rate is ₹60 per square feet (60 Rs / sq. ft). This comprehensive rate includes all 7-stage Italian diamond grinding, lippage leveling, authentic Klindex crystallization chemical bonding, and hydrophobic nano-seal coating with zero hidden material charges.",
     },
     {
       q: "Will marble diamond polishing create dust in my furnished home?",
@@ -80,7 +80,7 @@ export default async function HomePage() {
         {/* 5. Our 5-Stage Polishing Engineering Process */}
         <ProcessSection />
 
-        {/* 6. Live Cost Estimator & Quote Calculator (at ₹50 / sq. ft) */}
+        {/* 6. Live Cost Estimator & Quote Calculator (at ₹60 / sq. ft) */}
         <InstantQuoteSection />
 
         {/* 7. Client Testimonials & Google Business Review Link */}
@@ -96,7 +96,7 @@ export default async function HomePage() {
                 Trusted by 2,400+ Luxury Homeowners
               </h2>
               <p className="text-slate-600 text-sm">
-                Real homeowners who trusted Shine &amp; Polish Enterprises for Italian marble polishing at ₹50/sq.ft, sofa upholstery spa, and residential deep cleaning.
+                Real homeowners who trusted Shine &amp; Polish Enterprises for Italian marble polishing at ₹60/sq.ft, sofa upholstery spa, and residential deep cleaning.
               </p>
               <div className="pt-2">
                 <a
@@ -121,7 +121,7 @@ export default async function HomePage() {
                   ))}
                 </div>
                 <p className="text-xs text-slate-700 leading-relaxed italic">
-                  &ldquo;Our Italian Botticino marble in the living room had become completely dull with scratches. Shine &amp; Polish Enterprises charged their exact flat rate of ₹50 per square feet. The floor now reflects our chandeliers and balcony like liquid glass! Outstanding team.&rdquo;
+                  &ldquo;Our Italian Botticino marble in the living room had become completely dull with scratches. Shine &amp; Polish Enterprises charged their exact flat rate of ₹60 per square feet. The floor now reflects our chandeliers and balcony like liquid glass! Outstanding team.&rdquo;
                 </p>
                 <div className="pt-2 border-t border-slate-200/60 flex items-center justify-between">
                   <div>
@@ -129,7 +129,7 @@ export default async function HomePage() {
                       Ramesh Sharma
                     </strong>
                     <span className="text-[11px] text-slate-500">
-                      HSR Layout • Marble Polish (₹50/sq.ft)
+                      HSR Layout • Marble Polish (₹60/sq.ft)
                     </span>
                   </div>
                   <span className="text-[10px] font-bold text-emerald-700 bg-emerald-100 px-2 py-0.5 rounded-full">
@@ -192,7 +192,7 @@ export default async function HomePage() {
               <div className="text-center mb-6">
                 <h3 className="text-2xl font-bold text-slate-900">Frequently Asked Questions</h3>
                 <p className="text-xs text-slate-500 mt-1">
-                  Everything you need to know about our ₹50/sq.ft rate, techniques, and satisfaction guarantee.
+                  Everything you need to know about our ₹60/sq.ft rate, techniques, and satisfaction guarantee.
                 </p>
               </div>
 
@@ -213,7 +213,7 @@ export default async function HomePage() {
             </div>
           </div>
         </section>
-      </main>
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12"><div className="text-center mb-8"><h2 className="text-2xl sm:text-3xl font-black text-slate-900">Rate Card &amp; Our Process</h2><p className="text-sm text-slate-500 mt-2">Marble polish at ₹60/sq.ft — call +91 6362970578 / +91 9369024820</p></div><div className="grid md:grid-cols-2 gap-6"><img src="/images/rate-card-final7.jpg" alt="Shine and Polish Enterprises rate card" className="w-full h-auto rounded-3xl border border-slate-200 shadow-sm" loading="lazy" /><img src="/images/process-poster.jpg" alt="Shine and Polish Enterprises marble polishing process" className="w-full h-auto rounded-3xl border border-slate-200 shadow-sm" loading="lazy" /></div></section></main>
 
       <Footer />
     </div>
