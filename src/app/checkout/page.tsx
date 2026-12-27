@@ -120,7 +120,7 @@ export default function CheckoutPage() {
       const notificationDetails: OrderNotificationDetails = { orderNumber: data.orderNumber, customerName, customerPhone, customerEmail, location: `${address}${apartment ? `, ${apartment}` : ""}, ${city} - ${postalCode}`, serviceDate, timeSlot, propertyType, paymentMethod, specialNotes, items: items.map((item) => ({ name: item.serviceName, price: item.unitPrice, quantity: item.quantity })), subtotal, discount, totalAmount }; const orderMessage = buildOrderMessage(notificationDetails); const whatsappUrl = `https://wa.me/${OWNER_WHATSAPP_NUMBER}?text=${encodeURIComponent(orderMessage)}`; const emailUrl = `mailto:${OWNER_EMAIL}?subject=${encodeURIComponent(`New Order ${data.orderNumber} - Shine & Polish Enterprises`)}&body=${encodeURIComponent(orderMessage)}`; try { sessionStorage.setItem("shinePolishLastOrderNotification", JSON.stringify({ whatsappUrl, emailUrl, orderNumber: data.orderNumber })); } catch {} void notifyOwnerByEmail(notificationDetails, orderMessage); if (whatsappWindow && !whatsappWindow.closed) { whatsappWindow.location.href = whatsappUrl; } else { window.open(whatsappUrl, "_blank", "noopener,noreferrer"); } clearCart();
       router.push(`/order-confirmation/${data.orderNumber}`);
     } catch (err: any) {
-      whatsappWindow?.close(); console.error(err);
+      console.error(err); openOwnerNotification({ orderNumber: `SP-WA-${Date.now()}`, customerName, customerPhone, customerEmail, location: `${address}${apartment ? `, ${apartment}` : ""}, ${city} - ${postalCode}`, serviceDate, timeSlot, propertyType, paymentMethod, specialNotes, items: items.map((item) => ({ name: item.serviceName, price: item.unitPrice, quantity: item.quantity })), subtotal, discount, totalAmount }, whatsappWindow); setErrorMessage("Online saving failed, but WhatsApp has opened with your full order prefilled - please tap Send there to notify Sahil and confirm your booking."); return;
       setErrorMessage(err.message || "Something went wrong. Please try again.");
     } finally {
       setIsSubmitting(false);
@@ -707,5 +707,21 @@ async function notifyOwnerByEmail(d: OrderNotificationDetails, message: string) 
     });
   } catch {
     // Best-effort only: WhatsApp notification is the primary channel.
+  }
+}
+
+
+function openOwnerNotification(d: OrderNotificationDetails, whatsappWindow: Window | null) {
+  const orderMessage = buildOrderMessage(d);
+  const whatsappUrl = `https://wa.me/${OWNER_WHATSAPP_NUMBER}?text=${encodeURIComponent(orderMessage)}`;
+  const emailUrl = `mailto:${OWNER_EMAIL}?subject=${encodeURIComponent(`New Order ${d.orderNumber} - Shine & Polish Enterprises`)}&body=${encodeURIComponent(orderMessage)}`;
+  try {
+    sessionStorage.setItem("shinePolishLastOrderNotification", JSON.stringify({ whatsappUrl, emailUrl, orderNumber: d.orderNumber }));
+  } catch {}
+  void notifyOwnerByEmail(d, orderMessage);
+  if (whatsappWindow && !whatsappWindow.closed) {
+    whatsappWindow.location.href = whatsappUrl;
+  } else {
+    window.open(whatsappUrl, "_blank", "noopener,noreferrer");
   }
 }
