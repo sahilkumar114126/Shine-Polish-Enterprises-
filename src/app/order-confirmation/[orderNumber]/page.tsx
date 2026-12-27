@@ -24,7 +24,7 @@ export default function OrderConfirmationPage() {
   const orderNumber = (params?.orderNumber as string) || "";
   const [orderData, setOrderData] = useState<any>(null);
   const [items, setItems] = useState<any[]>([]);
-  const [loading, setLoading] = useState(true);
+  const [loading, setLoading] = useState(true); const [notification, setNotification] = useState<{ whatsappUrl: string; emailUrl: string } | null>(null); useEffect(() => { try { const raw = sessionStorage.getItem("shinePolishLastOrderNotification"); if (raw) { const parsed = JSON.parse(raw); if (parsed.orderNumber === orderNumber) setNotification(parsed); } } catch {} }, [orderNumber]);
 
   useEffect(() => {
     async function loadOrder() {
@@ -101,13 +101,13 @@ export default function OrderConfirmationPage() {
               Thank You, {orderData.customerName}!
             </h1>
             <p className="text-xs sm:text-sm text-slate-600 max-w-lg mx-auto mt-1">
-              Your service appointment with Shine &amp; Polish Enterprises has been scheduled. A confirmation email and SMS have been dispatched.
+              Your service appointment with Shine &amp; Polish Enterprises has been scheduled. WhatsApp should have opened with your order prefilled - please tap Send there to notify Sahil. If it did not open, use the buttons below.
             </p>
           </div>
 
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-slate-100 text-slate-800 font-mono text-xs font-bold">
             <span>Booking Reference:</span>
-            <span className="text-emerald-800 font-black">{orderData.orderNumber}</span>
+            <span className="text-emerald-800 font-black">{orderData.orderNumber}</span></div>{notification && (<div className="flex flex-wrap items-center justify-center gap-3 pt-2"><a href={notification.whatsappUrl} target="_blank" rel="noopener noreferrer" className="px-5 py-2.5 rounded-xl bg-[#25D366] hover:bg-[#1eb856] text-white font-bold text-xs shadow-sm transition">Send Order to Sahil on WhatsApp</a><a href={notification.emailUrl} className="px-5 py-2.5 rounded-xl border border-slate-300 hover:bg-slate-50 text-slate-800 font-bold text-xs transition">Email Order Details</a></div>)}<div className="hidden">
           </div>
 
           <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
