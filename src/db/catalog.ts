@@ -1,14 +1,10 @@
 // Built-in service catalog (rate card). Used to seed the database and as a
 // fallback whenever the database is empty or unreachable, so the storefront
 // always lists services and Add to Cart keeps working.
-const POLISH_IMG =
-  "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80";
-const CLEAN_IMG =
-  "https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1200&q=80";
-const SOFA_IMG =
-  "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1200&q=80";
-const BATH_IMG =
-  "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1200&q=80";
+const POLISH_IMG = "/images/marble-floor-reflection.jpg";
+const CLEAN_IMG = "/images/house-cleaning-team.jpg";
+const SOFA_IMG = "/images/sofa-cleaning-action.jpg";
+const BATH_IMG = "/images/house-cleaning-team.jpg";
 
 type Row = [
   slug: string,
