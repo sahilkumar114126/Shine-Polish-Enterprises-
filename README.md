@@ -1,7 +1,7 @@
 # Shine & Polish Enterprises 🪞✨
 
 A modern, high-conversion e-commerce and online service booking platform for **Shine & Polish Enterprises**, specializing in:
-- **Italian & Natural Marble Diamond Polishing** at **₹60 / Sq. Ft** (Flat transparent rate with 100% Mirror Finish Guarantee)
+- **Italian & Natural Marble Diamond Polishing** at **₹60 / Sq. Ft** (Flat transparent rate with mirror-like shine)
 - **Sofa & Upholstery Deep Extraction Foam Spa Cleaning**
 - **Complete Residential & Commercial Deep House Cleaning**
 
@@ -19,19 +19,19 @@ A modern, high-conversion e-commerce and online service booking platform for **S
 ## 🚀 Key Features
 
 1. **Service Catalog & Product Grid**:
-   - Italian & Natural Marble Diamond Crystallization Polish (₹60 / sq. ft)
+   - Italian & Natural Marble Diamond Polishing (₹60 / sq. ft)
    - Sofa Deep Foam Extraction Cleaning
-   - Complete House Deep Cleaning (3-Person Uniformed Crew)
-   - Granite & Terrazzo Crystallization Polish
+   - Complete House Deep Cleaning (Cleaning Team)
+   - Granite & Terrazzo Polishing
    - Marble Countertop & Vanity Restoration
    - Supreme All-In-One Residence Revitalization Package
 2. **Interactive Rate & Quote Calculator**:
    - Dynamic square footage slider calculating exact costs at ₹60/sq.ft in Indian Rupees (₹).
    - Instant callback request form.
 3. **Interactive Before & After Transformation Slider**:
-   - Visual comparison showing dull stone vs. 100% liquid mirror reflection.
+   - Visual comparison showing dull stone vs. mirror-like shine.
 4. **Real On-Site Service Photo Showcase**:
-   - Authentic on-site photos of industrial floor rotary machines, crystal reflections, 3-person cleaning crew, and sofa rotary foam extraction.
+   - Authentic on-site photos of rotary polishing machine, mirror-like shine, house cleaning, and sofa rotary foam extraction.
 5. **Customizable Booking Pages**:
    - Dynamic room and area size selection, luster finish preferences, preferred date and arrival time window.
    - Customer review submission system.

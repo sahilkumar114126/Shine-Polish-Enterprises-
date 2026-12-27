@@ -54,9 +54,9 @@ export default function InstantQuoteSection() {
           name,
           phone,
           serviceInterest: `${serviceType.toUpperCase()} - ${
-            serviceType === "marble" ? `${customSqFt} sq.ft @ ₹60/sq.ft` : sizeOption
+            serviceType === "marble" ? `${customSqFt} sq.ft @ ₹60/sq.ft`: sizeOption
           } (${finishOption})`,
-          estimatedArea: serviceType === "marble" ? `${customSqFt} sq.ft` : sizeOption,
+          estimatedArea: serviceType === "marble" ? `${customSqFt} sq.ft`: sizeOption,
           message: `Estimated Quote shown: ₹${estimatedPrice.toLocaleString("en-IN")}. Customer requested direct callback from Shine & Polish Enterprises.`,
         }),
       });
@@ -91,7 +91,7 @@ export default function InstantQuoteSection() {
                   <CheckCircle2 className="w-4 h-4" />
                 </div>
                 <div className="text-xs text-slate-700">
-                  <strong className="text-slate-900">Guaranteed Flat Rate:</strong> ₹60 / sq. ft with 7-stage Italian diamond honing, crystallization &amp; nano-seal included.
+                  <strong className="text-slate-900">Flat Rate:</strong> ₹60 / sq. ft with marble polishing and sealer included.
                 </div>
               </div>
 
@@ -100,7 +100,7 @@ export default function InstantQuoteSection() {
                   <CheckCircle2 className="w-4 h-4" />
                 </div>
                 <div className="text-xs text-slate-700">
-                  <strong className="text-slate-900">Pay On Completion:</strong> You only pay after the job is finished and signed off by you with a gloss meter check.
+                  <strong className="text-slate-900">Pay On Completion:</strong> You only pay after the job is finished and signed off by you with a final inspection.
                 </div>
               </div>
 
@@ -109,7 +109,7 @@ export default function InstantQuoteSection() {
                   <CheckCircle2 className="w-4 h-4" />
                 </div>
                 <div className="text-xs text-slate-700">
-                  <strong className="text-slate-900">Zero-Dust Slurry Extraction:</strong> Advanced wet slurry equipment keeps your walls, AC vents, and furniture completely clean.
+                  <strong className="text-slate-900">Wet Polishing Process:</strong> Advanced wet slurry equipment keeps your walls, AC vents, and furniture completely clean.
                 </div>
               </div>
             </div>
@@ -124,7 +124,7 @@ export default function InstantQuoteSection() {
               </a>
               <div className="flex items-center gap-2 text-emerald-700">
                 <ShieldCheck className="w-4 h-4" />
-                <span>100% Mirror Reflection Guarantee</span>
+                <span>Mirror-Like Shine</span>
               </div>
             </div>
           </div>
@@ -154,8 +154,7 @@ export default function InstantQuoteSection() {
                       onClick={() => setServiceType(s.id)}
                       className={`p-2.5 rounded-xl text-xs font-bold border transition text-center ${
                         serviceType === s.id
-                          ? "bg-emerald-700 text-white border-emerald-700 shadow-sm"
-                          : "bg-slate-50 text-slate-700 border-slate-200 hover:border-slate-400"
+                          ? "bg-emerald-700 text-white border-emerald-700 shadow-sm": "bg-slate-50 text-slate-700 border-slate-200 hover:border-slate-400"
                       }`}
                     >
                       {s.label}
@@ -185,8 +184,7 @@ export default function InstantQuoteSection() {
                         onClick={() => setCustomSqFt(sq)}
                         className={`p-2 rounded-xl text-xs font-bold border transition text-center ${
                           customSqFt === sq
-                            ? "bg-emerald-700 text-white border-emerald-700"
-                            : "bg-slate-50 text-slate-700 border-slate-200 hover:border-slate-300"
+                            ? "bg-emerald-700 text-white border-emerald-700": "bg-slate-50 text-slate-700 border-slate-200 hover:border-slate-300"
                         }`}
                       >
                         {sq} sq. ft
@@ -218,7 +216,7 @@ export default function InstantQuoteSection() {
                     </div>
                   </div>
                 </div>
-              ) : (
+              ): (
                 <div>
                   <label className="text-xs font-bold text-slate-700 block mb-2">
                     2. Size / Layout Specifications
@@ -236,8 +234,7 @@ export default function InstantQuoteSection() {
                         onClick={() => setSizeOption(opt.id)}
                         className={`p-2.5 rounded-xl text-xs font-bold border transition text-center ${
                           sizeOption === opt.id
-                            ? "bg-emerald-700 text-white border-emerald-700 shadow-sm"
-                            : "bg-slate-50 text-slate-700 border-slate-200 hover:border-slate-400"
+                            ? "bg-emerald-700 text-white border-emerald-700 shadow-sm": "bg-slate-50 text-slate-700 border-slate-200 hover:border-slate-400"
                         }`}
                       >
                         <span className="block">{opt.label}</span>
@@ -257,8 +254,7 @@ export default function InstantQuoteSection() {
                         onClick={() => setSizeOption(opt.id)}
                         className={`p-2.5 rounded-xl text-xs font-bold border transition text-center ${
                           sizeOption === opt.id
-                            ? "bg-emerald-700 text-white border-emerald-700 shadow-sm"
-                            : "bg-slate-50 text-slate-700 border-slate-200 hover:border-slate-400"
+                            ? "bg-emerald-700 text-white border-emerald-700 shadow-sm": "bg-slate-50 text-slate-700 border-slate-200 hover:border-slate-400"
                         }`}
                       >
                         <span className="block">{opt.label}</span>
@@ -278,8 +274,7 @@ export default function InstantQuoteSection() {
                         onClick={() => setSizeOption(opt.id)}
                         className={`p-2.5 rounded-xl text-xs font-bold border transition text-center ${
                           sizeOption === opt.id
-                            ? "bg-emerald-700 text-white border-emerald-700 shadow-sm"
-                            : "bg-slate-50 text-slate-700 border-slate-200 hover:border-slate-400"
+                            ? "bg-emerald-700 text-white border-emerald-700 shadow-sm": "bg-slate-50 text-slate-700 border-slate-200 hover:border-slate-400"
                         }`}
                       >
                         <span className="block">{opt.label}</span>
@@ -301,7 +296,7 @@ export default function InstantQuoteSection() {
                       ₹{estimatedPrice.toLocaleString("en-IN")}
                     </span>
                     <span className="text-xs text-slate-400">
-                      {serviceType === "marble" ? `(@ ₹60 / sq. ft)` : "(All materials & tax included)"}
+                      {serviceType === "marble" ? `(@ ₹60 / sq. ft)`: "(All materials & tax included)"}
                     </span>
                   </div>
                 </div>
@@ -309,12 +304,9 @@ export default function InstantQuoteSection() {
                 <a
                   href={`/services/${
                     serviceType === "marble"
-                      ? "marble-polishing-service"
-                      : serviceType === "sofa"
-                      ? "sofa-cleaning-service"
-                      : serviceType === "house"
-                      ? "house-cleaning-service"
-                      : "luxury-residence-all-in-one-combo"
+                      ? "marble-polishing-service": serviceType === "sofa"
+                      ? "sofa-cleaning-service": serviceType === "house"
+                      ? "house-cleaning-service": "luxury-residence-all-in-one-combo"
                   }`}
                   className="px-5 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-xs flex items-center gap-1.5 shadow-md transition shrink-0"
                 >
@@ -334,7 +326,7 @@ export default function InstantQuoteSection() {
                     <CheckCircle2 className="w-4 h-4 text-emerald-600" />
                     Thank you! Our specialist will call you at {phone} within 15 minutes.
                   </div>
-                ) : (
+                ): (
                   <form onSubmit={handleSubmit} className="flex flex-col sm:flex-row gap-2">
                     <input
                       type="text"
@@ -357,7 +349,7 @@ export default function InstantQuoteSection() {
                       disabled={isSubmitting}
                       className="px-4 py-2 bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold rounded-xl transition shrink-0 disabled:opacity-50"
                     >
-                      {isSubmitting ? "Submitting..." : "Request Fast Call"}
+                      {isSubmitting ? "Submitting...": "Request Fast Call"}
                     </button>
                   </form>
                 )}

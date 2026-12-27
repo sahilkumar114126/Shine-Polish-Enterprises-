@@ -15,7 +15,7 @@ export default function Footer() {
             <div>
               <h4 className="text-white font-bold text-sm">₹60 / Sq. Ft Flat Rate</h4>
               <p className="text-xs text-slate-400 mt-1">
-                Honest, transparent pricing for Italian &amp; natural marble diamond crystallization.
+                Honest, transparent pricing for Italian &amp; natural marble diamond polishing.
               </p>
             </div>
           </div>
@@ -25,9 +25,9 @@ export default function Footer() {
               <Shield className="w-6 h-6" />
             </div>
             <div>
-              <h4 className="text-white font-bold text-sm">Fully Insured &amp; Vetted</h4>
+              <h4 className="text-white font-bold text-sm">Serving Delhi NCR</h4>
               <p className="text-xs text-slate-400 mt-1">
-                Background-checked, uniformed technicians with 8+ years stone and upholstery expertise.
+                Marble polishing, sofa cleaning and house cleaning across Delhi NCR.
               </p>
             </div>
           </div>
@@ -37,9 +37,9 @@ export default function Footer() {
               <Sparkles className="w-6 h-6" />
             </div>
             <div>
-              <h4 className="text-white font-bold text-sm">Zero-Dust Slurry Tech</h4>
+              <h4 className="text-white font-bold text-sm">Wet Polishing Process</h4>
               <p className="text-xs text-slate-400 mt-1">
-                Wet diamond slurry extraction keeps your living space, walls, and furniture dust-free.
+                Wet diamond slurry extraction keeps your living space, walls, and furniture cleaner.
               </p>
             </div>
           </div>
@@ -51,7 +51,7 @@ export default function Footer() {
             <div>
               <h4 className="text-white font-bold text-sm">Pay After Inspection</h4>
               <p className="text-xs text-slate-400 mt-1">
-                Pay only on completion once you are 100% satisfied with the liquid mirror reflection.
+                Pay only on completion once you are satisfied with the mirror-like shine.
               </p>
             </div>
           </div>
@@ -74,7 +74,7 @@ export default function Footer() {
               </div>
             </div>
             <p className="text-xs text-slate-400 leading-relaxed max-w-sm">
-              Shine &amp; Polish Enterprises is your premier destination for high-gloss Italian marble restoration at ₹60/sq.ft, rotary upholstery sofa deep foam cleaning, and complete home deep cleaning. Real on-site craftsmanship, industrial-grade equipment, and uncompromised results.
+              Shine &amp; Polish Enterprises is your marble polishing service in Delhi NCR at ₹60/sq.ft, rotary upholstery sofa deep foam cleaning, and complete home deep cleaning. Real on-site craftsmanship, industrial-grade equipment, and uncompromised results.
             </p>
 
             {/* Social & Verification Badges */}
@@ -137,7 +137,7 @@ export default function Footer() {
                   href="/services/granite-terrazzo-crystallization"
                   className="hover:text-emerald-400 transition"
                 >
-                  Granite Crystallization (₹60/sq.ft)
+                  Granite Polishing (₹60/sq.ft)
                 </Link>
               </li>
               <li>
@@ -230,7 +230,7 @@ export default function Footer() {
               <li className="flex items-start gap-2.5">
                 <Clock className="w-4 h-4 text-amber-400 shrink-0 mt-0.5" />
                 <div>
-                  <span className="block text-white font-medium">Service Timing:</span>
+                  <span className="block text-white font-medium">Service Area: Delhi NCR (Delhi, Gurugram, Noida, Ghaziabad)</span>
                   <span>Monday - Sunday: 8:00 AM - 8:00 PM</span>
                 </div>
               </li>
@@ -257,7 +257,7 @@ export default function Footer() {
             >
               Instagram Page
             </a>
-            <span className="hover:text-slate-400 cursor-pointer">Quality Guarantee</span>
+            <span className="hover:text-slate-400 cursor-pointer">Quality Service</span>
           </div>
         </div>
       </div>

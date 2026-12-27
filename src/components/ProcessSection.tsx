@@ -6,8 +6,8 @@ export default function ProcessSection() {
     {
       num: "01",
       icon: SearchCheck,
-      title: "Inspection & Gloss Audit",
-      desc: "We analyze stone porosity, measure initial gloss meter levels (usually 20-35 GU), and identify deep scratches or etch marks.",
+      title: "Inspection & Shine Check",
+      desc: "We analyze stone porosity, measure initial current shine, and identify deep scratches or etch marks.",
     },
     {
       num: "02",
@@ -18,20 +18,20 @@ export default function ProcessSection() {
     {
       num: "03",
       icon: Disc3,
-      title: "7-Stage Diamond Honing",
-      desc: "Industrial single-disc buffers run through progressive diamond grits (100 to 3000) leveling lippage and removing scratches.",
+      title: "Diamond Polishing",
+      desc: "Our Surie Polex single-disc rotary machine is used with polishing pads to clean and polish the stone surface.",
     },
     {
       num: "04",
       icon: Sparkles,
-      title: "Italian Crystallization",
-      desc: "High-grade Klindex fluorosilicate compounds chemically bond with stone calcium, creating a permanent, glass-like liquid reflection.",
+      title: "Marble Polishing",
+      desc: "High-grade polishing compounds chemically bond with stone calcium, for a mirror-like shine.",
     },
     {
       num: "05",
       icon: Award,
-      title: "Nano-Sealing & Handover",
-      desc: "Penetrating stain-repellent seal locks in the shine against wine, oil, and coffee. We verify final gloss (95+ GU) with you.",
+      title: "Sealing & Handover",
+      desc: "Sealer is applied after polishing, and we check the final shine with you.",
     },
   ];
 
@@ -47,7 +47,7 @@ export default function ProcessSection() {
             Our 5-Stage Precision Polishing Method
           </h2>
           <p className="text-slate-600 text-sm leading-relaxed">
-            We don&apos;t use temporary wax coatings that wash off in 2 weeks. Our chemical crystallization modifies the crystalline stone surface for enduring liquid glass beauty.
+            We polish the stone surface step by step. Polishing restores a mirror-like shine to the stone surface.
           </p>
         </div>
 

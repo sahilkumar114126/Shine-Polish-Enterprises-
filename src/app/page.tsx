@@ -22,10 +22,7 @@ export default async function HomePage() {
   let allServices: any[] = [];
   try {
     await seedDatabase();
-    allServices = await db
-      .select()
-      .from(services)
-      .orderBy(desc(services.isFeatured));
+    allServices = await db.select().from(services).orderBy(desc(services.isFeatured));
   } catch (err) {
     console.error("Database query fallback in HomePage:", err);
   }
@@ -34,15 +31,15 @@ export default async function HomePage() {
   const faqs = [
     {
       q: "What is your Marble Polishing rate?",
-      a: "Our flat transparent rate is ₹60 per square feet (60 Rs / sq. ft). This comprehensive rate includes all 7-stage Italian diamond grinding, lippage leveling, authentic Klindex crystallization chemical bonding, and hydrophobic nano-seal coating with zero hidden material charges.",
+      a: "Our flat transparent rate is ₹60 per square feet (60 Rs / sq. ft). This comprehensive rate includes all 7-stage Italian diamond grinding, lippage leveling, authentic Surie Polex polishing chemical bonding, and hydrophobic sealer coating with zero hidden material charges.",
     },
     {
       q: "Will marble diamond polishing create dust in my furnished home?",
       a: "No. At Shine & Polish Enterprises, we utilize an advanced wet diamond slurry process coupled with immediate industrial hydro-vacuum extraction. Zero dry dust is released into your air, and all skirting and walls are masked with waterproof protective film.",
     },
     {
-      q: "How long does the mirror crystallization shine last?",
-      a: "Unlike superficial floor waxes that wear away in weeks, our Italian Klindex fluorosilicate compounds chemically bond with the calcium in your stone, hardening it and delivering a brilliant liquid mirror gloss that typically lasts 18 to 24 months with regular pH-neutral mopping.",
+      q: "How long does the mirror polishing shine last?",
+      a: "Unlike superficial floor waxes that wear away in weeks, our Italian polishing compounds chemically bond with the calcium in your stone, hardening it and delivering a brilliant liquid mirror gloss that typically lasts 18 to a period with regular pH-neutral mopping.",
     },
     {
       q: "How long does the sofa need to dry after rotary foam cleaning?",
@@ -50,11 +47,11 @@ export default async function HomePage() {
     },
     {
       q: "What is included in the Complete House Deep Cleaning service?",
-      a: "Our uniformed 3-person team performs exhaustive cleaning: kitchen chimney/stove degreasing, internal & external cabinet wiping, bathroom descaling & tile grout scrubbing, balcony railing washing, window glass cleaning, door & switchboard sanitization, and machine floor buffing.",
+      a: "Our cleaning team performs exhaustive cleaning: kitchen chimney/stove degreasing, internal & external cabinet wiping, bathroom descaling & tile grout scrubbing, balcony railing washing, window glass cleaning, door & switchboard sanitization, and machine floor buffing.",
     },
     {
       q: "Do I need to pay upfront before the technicians arrive?",
-      a: "No upfront payment is required! You can select 'Pay on Completion' at checkout. You only pay after our lead specialist conducts a final gloss meter inspection and you are 100% satisfied with the results.",
+      a: "No upfront payment is required! You can select 'Pay on Completion' at checkout. You only pay after our lead specialist conducts a final shine inspection and you are satisfied with the results.",
     },
   ];
 
@@ -93,10 +90,10 @@ export default async function HomePage() {
                 Google Verified Ratings (4.9 ★)
               </div>
               <h2 className="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight">
-                Trusted by 2,400+ Luxury Homeowners
+                Rated 4.9/5 on Google (13 reviews)
               </h2>
               <p className="text-slate-600 text-sm">
-                Real homeowners who trusted Shine &amp; Polish Enterprises for Italian marble polishing at ₹60/sq.ft, sofa upholstery spa, and residential deep cleaning.
+                Marble polishing, sofa cleaning and house cleaning in Delhi NCR (Delhi, Gurugram, Noida and Ghaziabad).
               </p>
               <div className="pt-2">
                 <a
@@ -112,87 +109,19 @@ export default async function HomePage() {
               </div>
             </div>
 
-            {/* Testimonials Grid */}
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-              <div className="p-6 rounded-3xl bg-slate-50 border border-slate-200/80 space-y-4 shadow-xs">
-                <div className="flex text-amber-400">
-                  {[...Array(5)].map((_, i) => (
-                    <Star key={i} className="w-4 h-4 fill-amber-400" />
-                  ))}
-                </div>
-                <p className="text-xs text-slate-700 leading-relaxed italic">
-                  &ldquo;Our Italian Botticino marble in the living room had become completely dull with scratches. Shine &amp; Polish Enterprises charged their exact flat rate of ₹60 per square feet. The floor now reflects our chandeliers and balcony like liquid glass! Outstanding team.&rdquo;
-                </p>
-                <div className="pt-2 border-t border-slate-200/60 flex items-center justify-between">
-                  <div>
-                    <strong className="text-xs font-bold text-slate-900 block">
-                      Ramesh Sharma
-                    </strong>
-                    <span className="text-[11px] text-slate-500">
-                      HSR Layout • Marble Polish (₹60/sq.ft)
-                    </span>
-                  </div>
-                  <span className="text-[10px] font-bold text-emerald-700 bg-emerald-100 px-2 py-0.5 rounded-full">
-                    Verified Google Review
-                  </span>
-                </div>
-              </div>
-
-              <div className="p-6 rounded-3xl bg-slate-50 border border-slate-200/80 space-y-4 shadow-xs">
-                <div className="flex text-amber-400">
-                  {[...Array(5)].map((_, i) => (
-                    <Star key={i} className="w-4 h-4 fill-amber-400" />
-                  ))}
-                </div>
-                <p className="text-xs text-slate-700 leading-relaxed italic">
-                  &ldquo;The upholstery technician arrived with an electric rotary foam scrubber and an industrial extraction machine. He brought our grey velvet chesterfield back to life after years of coffee spills and pet hair. Smells fresh, looks brand new!&rdquo;
-                </p>
-                <div className="pt-2 border-t border-slate-200/60 flex items-center justify-between">
-                  <div>
-                    <strong className="text-xs font-bold text-slate-900 block">
-                      Vikram Malhotra
-                    </strong>
-                    <span className="text-[11px] text-slate-500">
-                      Indiranagar • Sofa Spa
-                    </span>
-                  </div>
-                  <span className="text-[10px] font-bold text-emerald-700 bg-emerald-100 px-2 py-0.5 rounded-full">
-                    Verified Google Review
-                  </span>
-                </div>
-              </div>
-
-              <div className="p-6 rounded-3xl bg-slate-50 border border-slate-200/80 space-y-4 shadow-xs">
-                <div className="flex text-amber-400">
-                  {[...Array(5)].map((_, i) => (
-                    <Star key={i} className="w-4 h-4 fill-amber-400" />
-                  ))}
-                </div>
-                <p className="text-xs text-slate-700 leading-relaxed italic">
-                  &ldquo;The 3-person team in green jumpsuits cleaned every nook of our 3 BHK flat before our move-in. Kitchen chimney grease was stripped completely, bathroom tiles descaled, and balcony glass is crystal clear. 10/10 service.&rdquo;
-                </p>
-                <div className="pt-2 border-t border-slate-200/60 flex items-center justify-between">
-                  <div>
-                    <strong className="text-xs font-bold text-slate-900 block">
-                      Pooja Hegde
-                    </strong>
-                    <span className="text-[11px] text-slate-500">
-                      Whitefield • Deep House Clean
-                    </span>
-                  </div>
-                  <span className="text-[10px] font-bold text-emerald-700 bg-emerald-100 px-2 py-0.5 rounded-full">
-                    Verified Google Review
-                  </span>
-                </div>
-              </div>
-            </div>
-
+        {/* Google Reviews */}
+        <div className="max-w-2xl mx-auto p-8 rounded-3xl bg-slate-50 border border-slate-200/80 space-y-4 shadow-xs text-center">
+          <div className="flex justify-center text-amber-400">{[...Array(5)].map((_, i) => (<Star key={i} className="w-6 h-6 fill-amber-400" />))}</div>
+          <p className="text-2xl font-extrabold text-slate-900">4.9/5 on Google (13 reviews)</p>
+          <p className="text-sm text-slate-600">Read our customer reviews on Google, or share your experience after your service.</p>
+          <a href="https://share.google/JsvAflZCEwBoBI2r0" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-emerald-700 text-white font-bold text-sm hover:bg-emerald-800 transition"><span>Read Reviews on Google</span><ArrowRight className="w-4 h-4" /></a>
+        </div>
             {/* FAQ Accordions */}
             <div className="max-w-3xl mx-auto pt-8 space-y-4">
               <div className="text-center mb-6">
                 <h3 className="text-2xl font-bold text-slate-900">Frequently Asked Questions</h3>
                 <p className="text-xs text-slate-500 mt-1">
-                  Everything you need to know about our ₹60/sq.ft rate, techniques, and satisfaction guarantee.
+                  Everything you need to know about our ₹60/sq.ft rate, techniques, and service.
                 </p>
               </div>
 

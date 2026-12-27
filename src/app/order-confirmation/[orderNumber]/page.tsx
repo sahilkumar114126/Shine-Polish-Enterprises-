@@ -171,7 +171,7 @@ export default function OrderConfirmationPage() {
                     {orderData.technicianName}
                   </span>
                   <span className="text-emerald-700 font-semibold block text-[11px]">
-                    Uniformed, Insured &amp; Background-Checked
+                    Shine &amp; Polish Enterprises
                   </span>
                 </div>
               </div>

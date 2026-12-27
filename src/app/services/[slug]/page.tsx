@@ -133,16 +133,14 @@ export default function ServiceDetailPage() {
 
   const galleryImages =
     service.galleryUrls && service.galleryUrls.length > 0
-      ? service.galleryUrls
-      : [service.imageUrl];
+      ? service.galleryUrls: [service.imageUrl];
 
   const handleOptionChange = (
     optionId: string,
     choiceLabel: string,
     priceDelta: number
   ) => {
-    setSelectedOptions((prev) => ({
-      ...prev,
+    setSelectedOptions((prev) => ({...prev,
       [optionId]: { label: choiceLabel, priceDelta },
     }));
   };
@@ -185,7 +183,7 @@ export default function ServiceDetailPage() {
       });
       if (res.ok) {
         const data = await res.json();
-        setReviewsList([data.review, ...reviewsList]);
+        setReviewsList([data.review,...reviewsList]);
         setReviewSubmitted(true);
         setShowReviewForm(false);
       }
@@ -258,8 +256,7 @@ export default function ServiceDetailPage() {
                     onClick={() => setActiveImageIndex(idx)}
                     className={`relative w-24 h-20 rounded-xl overflow-hidden border-2 shrink-0 transition ${
                       activeImageIndex === idx
-                        ? "border-emerald-600 shadow-md scale-95"
-                        : "border-slate-200 opacity-70 hover:opacity-100"
+                        ? "border-emerald-600 shadow-md scale-95": "border-slate-200 opacity-70 hover:opacity-100"
                     }`}
                   >
                     <Image src={img} alt={`Gallery view ${idx}`} fill className="object-cover" />
@@ -356,15 +353,13 @@ export default function ServiceDetailPage() {
                             }
                             className={`p-3 rounded-xl text-left text-xs font-medium border flex items-center justify-between transition ${
                               isSelected
-                                ? "bg-emerald-50 border-emerald-600 text-emerald-950 font-semibold ring-1 ring-emerald-600"
-                                : "bg-white border-slate-200 text-slate-700 hover:border-slate-300"
+                                ? "bg-emerald-50 border-emerald-600 text-emerald-950 font-semibold ring-1 ring-emerald-600": "bg-white border-slate-200 text-slate-700 hover:border-slate-300"
                             }`}
                           >
                             <span>{choice.label}</span>
                             <span className="text-xs font-bold text-slate-900">
                               {choice.priceDelta > 0
-                                ? `+₹${choice.priceDelta}`
-                                : "Included"}
+                                ? `+₹${choice.priceDelta}`: "Included"}
                             </span>
                           </button>
                         );
@@ -457,11 +452,11 @@ export default function ServiceDetailPage() {
                 </button>
               </div>
 
-              {/* Guarantee Pill */}
+              {/* service Pill */}
               <div className="p-3 bg-slate-50 rounded-xl border border-slate-200/80 text-[11px] text-slate-600 flex items-start gap-2.5">
                 <ShieldCheck className="w-4 h-4 text-emerald-700 shrink-0 mt-0.5" />
                 <div>
-                  <strong className="text-slate-800">Zero Risk Booking:</strong> You pay nothing online today unless you choose to. Pay after technician inspection and your complete satisfaction.
+                  <strong className="text-slate-800">Pay After Inspection:</strong> You pay nothing online today unless you choose to. Pay after technician inspection and your complete satisfaction.
                 </div>
               </div>
             </div>
@@ -504,7 +499,7 @@ export default function ServiceDetailPage() {
               <Sparkles className="w-4 h-4" />
               <span>Professional Equipment &amp; Chemistry</span>
             </div>
-            <h3 className="text-xl font-bold">Industrial Grade Gear Used On-Site</h3>
+            <h3 className="text-xl font-bold">Equipment Used On-Site</h3>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 pt-2">
               {service.equipmentUsed.map((equip: string, i: number) => (
                 <div
@@ -536,7 +531,7 @@ export default function ServiceDetailPage() {
               onClick={() => setShowReviewForm(!showReviewForm)}
               className="px-4 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold transition"
             >
-              {showReviewForm ? "Cancel Review" : "Write a Review"}
+              {showReviewForm ? "Cancel Review": "Write a Review"}
             </button>
           </div>
 
@@ -586,7 +581,7 @@ export default function ServiceDetailPage() {
                   required
                   value={reviewTitle}
                   onChange={(e) => setReviewTitle(e.target.value)}
-                  placeholder="e.g. Flawless mirror reflection, technician was courteous!"
+                  placeholder="e.g. Mirror-like mirror reflection, technician was courteous!"
                   className="w-full px-3 py-2 text-xs rounded-xl border border-slate-300 bg-white"
                 />
               </div>

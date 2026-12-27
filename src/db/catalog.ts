@@ -45,7 +45,7 @@ export const SERVICE_CATALOG = ROWS.map(
     pricingUnit,
     durationEstimate: "As per area",
     rating: "4.9",
-    reviewCount: 100,
+    reviewCount: 13,
     imageUrl,
     galleryUrls: [imageUrl],
     features: ["Trained professionals", "Quality materials", "Transparent rate-card pricing"],

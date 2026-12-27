@@ -33,12 +33,12 @@ export default function HeroSection() {
 
             {/* Main Heading */}
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black text-white tracking-tight leading-[1.1]">
-              Mirror-Shine Marble at ₹60/Sq.Ft, Pristine Sofas &amp; Spotless Homes
+              Marble Polishing at ₹60/Sq.Ft, Sofa Cleaning &amp; House Cleaning in Delhi NCR
             </h1>
 
             {/* Subtext */}
             <p className="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto lg:mx-0 leading-relaxed font-normal">
-              Specialist diamond-grit marble restoration at <strong className="text-emerald-400 font-extrabold">₹60 per square feet</strong>, rotary upholstery foam extraction, and complete residential deep cleaning. Real on-site craftsmanship with a <strong className="text-white font-semibold">100% mirror reflection guarantee</strong>.
+              Specialist diamond-grit marble restoration at <strong className="text-emerald-400 font-extrabold">₹60 per square feet</strong>, rotary upholstery foam extraction, and complete residential deep cleaning. Real on-site craftsmanship with a <strong className="text-white font-semibold">a mirror-like shine</strong>.
             </p>
 
             {/* Fast Value Bullets */}
@@ -58,7 +58,7 @@ export default function HeroSection() {
               <div className="flex items-center gap-2 p-2.5 rounded-xl bg-slate-800/60 border border-slate-700/60">
                 <Home className="w-4 h-4 text-emerald-400 shrink-0" />
                 <span className="text-xs font-semibold text-slate-200">
-                  3-Person Deep Clean Crew
+                  House Deep Cleaning
                 </span>
               </div>
             </div>
@@ -110,7 +110,7 @@ export default function HeroSection() {
 
               <div className="flex items-center gap-1.5 text-emerald-400 font-semibold">
                 <ShieldCheck className="w-4 h-4" />
-                <span>Zero-Dust Slurry Extraction</span>
+                <span>Wet Polishing Process</span>
               </div>
 
               <div className="flex items-center gap-1.5 text-slate-300 font-semibold">
@@ -140,7 +140,7 @@ export default function HeroSection() {
                     <span>Rate: ₹60 / Sq. Ft</span>
                   </div>
                   <div className="px-3 py-1 rounded-full bg-black/60 backdrop-blur-md text-white text-xs font-semibold">
-                    100% Satisfaction
+                    Pay After Inspection
                   </div>
                 </div>
 
@@ -152,7 +152,7 @@ export default function HeroSection() {
                         Signature Master Service
                       </span>
                       <h3 className="font-extrabold text-white text-sm">
-                        Italian Marble Diamond Crystallization
+                        Italian Marble Diamond Polishing
                       </h3>
                     </div>
                     <div className="text-right">
@@ -164,7 +164,7 @@ export default function HeroSection() {
                   <div className="flex items-center justify-between text-[11px] text-slate-300 pt-1 border-t border-slate-800">
                     <span className="flex items-center gap-1 text-emerald-400 font-medium">
                       <CheckCircle2 className="w-3.5 h-3.5" />
-                      Mirror Gloss Finish Guaranteed
+                      Mirror-Like Shine
                     </span>
                     <Link
                       href="/services/marble-polishing-service"
@@ -183,7 +183,7 @@ export default function HeroSection() {
                 ₹60<br/>sq.ft
               </div>
               <div>
-                <span className="text-xs font-bold text-white block">Special Rate Guaranteed</span>
+                <span className="text-xs font-bold text-white block">Special Rate</span>
                 <span className="text-[11px] text-slate-400 block">No Hidden Travel Charges</span>
               </div>
             </div>

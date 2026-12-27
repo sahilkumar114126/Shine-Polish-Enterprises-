@@ -16,10 +16,10 @@ export default function BeforeAfterSlider() {
             Visual Transformation
           </div>
           <h2 className="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight">
-            See the Liquid Mirror Reflection Difference
+            See the Mirror-Like Shine Difference
           </h2>
           <p className="text-slate-600 text-sm leading-relaxed">
-            Drag the slider to compare dull, scratched stone with our 7-stage Italian diamond crystallization polish.
+            Drag the slider to compare dull, scratched stone with our marble polishing.
           </p>
         </div>
 
@@ -30,12 +30,12 @@ export default function BeforeAfterSlider() {
             <div className="absolute inset-0">
               <Image
                 src="/images/marble-floor-reflection.jpg"
-                alt="After Diamond Crystallization Polish"
+                alt="After Diamond Polishing Polish"
                 fill
                 className="object-cover"
               />
               <div className="absolute top-4 right-4 z-10 px-3.5 py-1.5 rounded-full bg-emerald-800/90 backdrop-blur-md text-white font-extrabold text-xs shadow-md">
-                AFTER: 100% Mirror Crystallization
+                AFTER: Mirror-Like Shine
               </div>
             </div>
 
@@ -83,7 +83,7 @@ export default function BeforeAfterSlider() {
           <div className="p-5 bg-slate-900 text-white flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
             <div className="flex items-center gap-2 text-emerald-400 font-bold">
               <CheckCircle2 className="w-4 h-4" />
-              <span>Real gloss meter increase from 22 GU (dull) to 96 GU (mirror glass)</span>
+              <span>Dull, scratched stone compared with a mirror-like shine after polishing</span>
             </div>
             <span className="text-slate-400">
               Drag left or right to reveal the full reflection

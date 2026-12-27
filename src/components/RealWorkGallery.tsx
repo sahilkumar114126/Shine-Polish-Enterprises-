@@ -20,39 +20,39 @@ interface GalleryItem {
 const galleryItems: GalleryItem[] = [
   {
     id: "marble-polishing-action",
-    title: "Heavy-Duty Rotary Buffer in Action on Italian Marble",
+    title: "Surie Polex Rotary Machine Polishing Marble",
     serviceCategory: "Marble Diamond Polishing",
     serviceSlug: "marble-polishing-service",
     image: "/images/marble-polishing-action.jpg",
-    tag: "Real On-Site Job • Penthouse Balcony Suite",
+    tag: "Real On-Site Job",
     description:
-      "Our specialist technician operating a 3HP heavy single-disc industrial floor machine with diamond abrasive pads. Notice the wet, crisp reflection forming on the beige Italian marble floor even while polishing.",
-    equipment: "Klindex Single Disc Buffer + Italian Crystallization Paste",
-    result: "Scratches eliminated • 95+ Gloss Meter Reading",
+      "Our specialist technician operating a Surie Polex single-disc rotary machine with diamond abrasive pads. Notice the wet, crisp reflection forming on the beige Italian marble floor even while polishing.",
+    equipment: "Surie Polex single-disc rotary machine + polishing compounds",
+    result: "Polished finish • Mirror-like shine",
   },
   {
     id: "marble-mirror-reflection",
-    title: "Pristine Mirror Reflection on Restored Marble Floor",
-    serviceCategory: "Marble Crystallization",
+    title: "Mirror-Like Shine on Restored Marble Floor",
+    serviceCategory: "Marble Polishing",
     serviceSlug: "marble-polishing-service",
     image: "/images/marble-floor-reflection.jpg",
-    tag: "Final Handover • Luxury Apartment",
+    tag: "Final Handover",
     description:
-      "Finished result showing a breathtaking, flawless liquid mirror reflection of the floor-to-ceiling glass balcony doors and 3D wave wall art. The marble surface is hardened and sealed against liquid stains.",
-    equipment: "Fluorosilicate Thermo-Chemical Crystallization + Nano Seal",
-    result: "Crystal mirror reflection • Stain repellent for 24 months",
+      "Finished result showing a breathtaking, clean mirror-like shine of the floor-to-ceiling glass balcony doors and 3D wave wall art. The marble surface is hardened and sealed against liquid stains.",
+    equipment: "Marble polishing compounds + sealer",
+    result: "Mirror-like shine • Sealer applied",
   },
   {
     id: "house-cleaning-crew",
-    title: "Uniformed 3-Person Deep House Cleaning Crew",
+    title: "Deep House Cleaning Team",
     serviceCategory: "Complete House Deep Cleaning",
     serviceSlug: "house-cleaning-service",
     image: "/images/house-cleaning-team.jpg",
     tag: "Real On-Site Crew • Full Residence Deep Clean",
     description:
-      "Our uniformed crew in dark green work overalls and yellow protective gloves deep cleaning a modern open-concept home. Kitchen island quartz wiped, hardwood floors mopped, fireplace mantel detailed.",
-    equipment: "HEPA Vacuums + Steam Degreaser + Color-Coded Microfiber",
-    result: "100% dust & grease free • Hospital-grade sanitized",
+      "Our cleaning team in dark green work overalls and yellow protective gloves deep cleaning a modern open-concept home. Kitchen island quartz wiped, hardwood floors mopped, fireplace mantel detailed.",
+    equipment: "Vacuum + microfiber cleaning tools",
+    result: "Deep cleaned • Kitchen and bathroom degreased",
   },
   {
     id: "sofa-foaming-extraction",
@@ -74,8 +74,7 @@ export default function RealWorkGallery() {
 
   const filtered =
     activeTab === "all"
-      ? galleryItems
-      : galleryItems.filter((item) =>
+      ? galleryItems: galleryItems.filter((item) =>
           item.serviceCategory.toLowerCase().includes(activeTab.toLowerCase())
         );
 
@@ -93,7 +92,7 @@ export default function RealWorkGallery() {
             Authentic On-Site Work Portfolio
           </div>
           <h2 className="text-3xl sm:text-4xl font-black text-white tracking-tight">
-            See Real Results from Our Master Technicians
+            See Real Results from Our Work
           </h2>
           <p className="text-slate-400 text-sm sm:text-base leading-relaxed">
             No stock illusions. These are actual high-resolution photographs from our daily on-site marble restoration, rotary sofa foaming, and residential deep cleaning projects.
@@ -112,8 +111,7 @@ export default function RealWorkGallery() {
                 onClick={() => setActiveTab(tab.id)}
                 className={`px-4 py-1.5 rounded-full text-xs font-semibold transition ${
                   activeTab === tab.id
-                    ? "bg-emerald-600 text-white shadow-md"
-                    : "bg-slate-800 text-slate-400 hover:text-white hover:bg-slate-700"
+                    ? "bg-emerald-600 text-white shadow-md": "bg-slate-800 text-slate-400 hover:text-white hover:bg-slate-700"
                 }`}
               >
                 {tab.label}
@@ -204,7 +202,7 @@ export default function RealWorkGallery() {
                     <span className="text-slate-200 font-medium block mt-0.5">{item.equipment}</span>
                   </div>
                   <div className="bg-slate-900/60 p-2.5 rounded-xl border border-slate-800">
-                    <span className="text-slate-400 block text-[11px]">Verified Outcome:</span>
+                    <span className="text-slate-400 block text-[11px]">Result:</span>
                     <span className="text-emerald-400 font-medium block mt-0.5">{item.result}</span>
                   </div>
                 </div>
@@ -212,7 +210,7 @@ export default function RealWorkGallery() {
                 <div className="pt-2 flex items-center justify-between">
                   <span className="text-xs text-slate-400 flex items-center gap-1.5">
                     <CheckCircle2 className="w-4 h-4 text-emerald-400" />
-                    Verified On-Site Work
+                    On-Site Work
                   </span>
 
                   <Link
