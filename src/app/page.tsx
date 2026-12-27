@@ -35,15 +35,15 @@ export default async function HomePage() {
     },
     {
       q: "Will marble diamond polishing create dust in my furnished home?",
-      a: "No. At Shine & Polish Enterprises, we utilize an advanced wet diamond slurry process coupled with immediate industrial hydro-vacuum extraction. Zero dry dust is released into your air, and all skirting and walls are masked with waterproof protective film.",
+    a: "We use a wet polishing process and cover nearby furniture. Some dust and slurry are normal during polishing, and we clean up as we work.",
     },
     {
       q: "How long does the mirror polishing shine last?",
-      a: "Unlike superficial floor waxes that wear away in weeks, our Italian polishing compounds chemically bond with the calcium in your stone, hardening it and delivering a brilliant liquid mirror gloss that typically lasts 18 to a period with regular pH-neutral mopping.",
+    a: "Polishing restores a mirror-like shine. How long it lasts depends on use and maintenance.",
     },
     {
       q: "How long does the sofa need to dry after rotary foam cleaning?",
-      a: "Our dual-action injection-extraction equipment pulls out over 90% of moisture immediately along with the dissolved dirt. Your sofa will be completely dry and ready for comfortable use within 2 to 3 hours.",
+    a: "Our extraction equipment removes dirty water from the fabric. Drying time depends on fabric and weather.",
     },
     {
       q: "What is included in the Complete House Deep Cleaning service?",
