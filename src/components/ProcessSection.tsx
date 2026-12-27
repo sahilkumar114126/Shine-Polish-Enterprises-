@@ -7,7 +7,7 @@ export default function ProcessSection() {
       num: "01",
       icon: SearchCheck,
       title: "Inspection & Shine Check",
-      desc: "We analyze stone porosity, measure initial current shine, and identify deep scratches or etch marks.",
+      desc: "We analyze stone porosity, check the current shine, and identify deep scratches or etch marks.",
     },
     {
       num: "02",
@@ -25,7 +25,7 @@ export default function ProcessSection() {
       num: "04",
       icon: Sparkles,
       title: "Marble Polishing",
-      desc: "High-grade polishing compounds chemically bond with stone calcium, for a mirror-like shine.",
+      desc: "Polishing compounds are worked over the stone for a mirror-like shine.",
     },
     {
       num: "05",

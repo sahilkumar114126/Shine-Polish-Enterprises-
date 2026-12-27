@@ -109,7 +109,7 @@ export default function InstantQuoteSection() {
                   <CheckCircle2 className="w-4 h-4" />
                 </div>
                 <div className="text-xs text-slate-700">
-                  <strong className="text-slate-900">Wet Polishing Process:</strong> Advanced wet slurry equipment keeps your walls, AC vents, and furniture completely clean.
+                  <strong className="text-slate-900">Wet Polishing Process:</strong> Advanced wet slurry equipment helps keep the work area cleaner.
                 </div>
               </div>
             </div>

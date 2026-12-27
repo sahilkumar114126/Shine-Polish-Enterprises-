@@ -64,7 +64,7 @@ const galleryItems: GalleryItem[] = [
     description:
       "Upholstery specialist applying high-speed rotary orbital foam agitation with active enzymatic shampoo, alongside transparent wet suction wand pulling embedded grime and dark soil into the extraction tank.",
     equipment: "Motorized Orbital Foam Scrubber + Twin-Motor Wet Vacuum",
-    result: "Deep allergens & coffee stains extracted • Dry in 2 hours",
+    result: "Sofa deep cleaned • Drying time varies by fabric",
   },
 ];
 
