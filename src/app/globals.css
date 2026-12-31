@@ -9,3 +9,18 @@
     scrollbar-width: none;
   }
 }
+
+html { scroll-behavior: smooth; }
+@keyframes shine-fade-up { from { opacity: 0; transform: translateY(26px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes shine-button-glow { 0%, 100% { box-shadow: 0 0 0 0 rgba(16,185,129,0.45); } 50% { box-shadow: 0 0 0 9px rgba(16,185,129,0); } }
+body { animation: shine-fade-up 0.7s ease-out both; }
+@supports (animation-timeline: view()) { section { animation: shine-fade-up linear both; animation-timeline: view(); animation-range: entry 0% entry 45%; } }
+img { transition: transform 0.6s ease; }
+img:hover { transform: scale(1.04); }
+a, button { transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease; }
+a:hover, button:hover { transform: translateY(-2px); filter: brightness(1.08); }
+a:active, button:active { transform: translateY(0) scale(0.98); }
+a[href^="tel:"], a[href*="wa.me"], a[href*="whatsapp"] { animation: shine-button-glow 2.4s ease-in-out infinite; }
+section div[class*="rounded"] { transition: transform 0.35s ease, box-shadow 0.35s ease; }
+section div[class*="rounded"]:hover { transform: translateY(-4px); }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } html { scroll-behavior: auto; } }
