@@ -4,15 +4,18 @@ import "./globals.css";
 import { CartProvider } from "@/context/CartContext";
 
 export const metadata: Metadata = {
-  title: "Shine & Polish Enterprises | Marble Polish in Delhi NCR at ₹60/Sq.Ft, Sofa & House Cleaning",
+  title: "Marble Polishing in Delhi NCR at Rs60/sq.ft | Shine & Polish Enterprises",
   description:
-    "Shine & Polish Enterprises - Marble Polishing at ₹60/sq.ft, Sofa Cleaning & House Deep Cleaning. Call +91 6362970578 / +91 9369024820 or email shinepolishenterprises@gmail.com. mirror-like shine.",
+    "Shine & Polish Enterprises offers marble polishing in Delhi NCR at Rs60/sq.ft, sofa cleaning and house deep cleaning across Delhi, Gurgaon, Noida, Ghaziabad and Faridabad. Call +91 6362970578 / +91 9369024820 or email shinepolishenterprises@gmail.com for a mirror-like shine.",
   keywords: [
-    "marble polish 50rs per square feet",
-    "marble polish rate 50rs",
-    "marble polish service",
-    "sofa cleaning service",
-    "house cleaning service",
+    "marble polishing Delhi NCR",
+    "marble polishing in Delhi",
+    "marble polishing Gurgaon",
+    "marble polishing Noida",
+    "marble polish rate Rs60 per square feet",
+    "marble polishing service",
+    "sofa cleaning service Delhi NCR",
+    "house deep cleaning Delhi NCR",
     "shine & polish enterprises",
     "shinepolishenterprises@gmail.com",
     "6362970578",
