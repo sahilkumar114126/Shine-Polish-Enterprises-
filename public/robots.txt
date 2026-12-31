@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shine-polish-enterprises-vpqj.vercel.app/sitemap.xml
